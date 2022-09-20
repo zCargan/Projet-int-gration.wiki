@@ -1,1 +1,0 @@
-Fonctionnement de la méthodologie Agile / Scrum
