@@ -7,6 +7,7 @@
 ### Lien vers le gestionnaire de sources
 
 ### Lien vers le gestionnaire de tâches
+[Trello](https://trello.com/b/XPw4bPYA/projet-dintégration)
 
 ### Lien vers le gestionnaire de temps
 
