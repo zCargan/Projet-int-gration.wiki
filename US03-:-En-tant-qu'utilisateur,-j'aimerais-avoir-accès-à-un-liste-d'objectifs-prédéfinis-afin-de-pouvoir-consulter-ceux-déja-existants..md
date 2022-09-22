@@ -46,3 +46,8 @@ En étant présent sur son profil, l'utilisateur peut voir tous les objectifs di
 * Modification de l'attribution des objectifs en rajoutant l'utilisateurs dans les objectifs séléctionnés.
 
 # Découpage en tâches
+
+1) Créer la liste des objectifs sur la base de données
+2) Récupération des objectifs depuis la base de données
+3) Affichage des objectifs dans la page frontend prévue à cet effet
+4) Modification en base de données indiquant les utilisateurs ayant sélectionnés ces objectifs
