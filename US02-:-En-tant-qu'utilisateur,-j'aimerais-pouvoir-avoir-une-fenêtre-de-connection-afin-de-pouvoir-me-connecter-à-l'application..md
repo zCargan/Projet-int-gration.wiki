@@ -17,7 +17,7 @@ Avoir accès à l'application afin de pouvoir se lancer ses objectifs
 * Vérification des champs introduits dans le formulaire
 * L'email soumise ne doit pas déjà être encodé en base de donnée afin de permettre la création de compte
 * Le mot de passe du compte doit être suffisamment complexe 
-(* email de confirmation envoyé à l'adresse email renseignée)
+* (email de confirmation envoyé à l'adresse email renseignée)
 * L'utilisateur est au courant des champs obligatoires pour la création de leur compte
 * Tous les champs obligatoires doivent être remplis afin de confirmer la création du compte
 * Vérification des mots de passe (ils doivent tous les deux être semblable) 
