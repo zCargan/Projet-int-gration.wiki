@@ -28,7 +28,14 @@ L'objectif est de pouvoir créer ses propres objectifs afin de pouvoir personnal
 
 ## Maquettes
 
+Emplacement du bouton de création des nouveaux objectifs
+
 ![new obj](https://user-images.githubusercontent.com/64102236/191755511-f7d2bf2d-7f55-47ff-af1e-173fa860d70c.png)
+
+Champs demandés pour les nouveaux objectifs
+
+![new obj 2](https://user-images.githubusercontent.com/64102236/191758123-55ae3007-e1cf-4a90-9c4b-b09dc91f4545.png)
+
 
 
 # Dépendances techniques
