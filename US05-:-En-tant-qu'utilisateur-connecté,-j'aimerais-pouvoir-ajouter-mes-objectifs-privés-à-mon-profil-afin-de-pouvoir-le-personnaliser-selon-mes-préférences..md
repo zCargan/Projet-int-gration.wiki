@@ -28,14 +28,22 @@ Ceci servira aux utilisateurs de rendre privé ses objectifs afin que tous les u
 
 * serveur backend fonctionnel.
 * Base de données fonctionnel.
+* Liste des objectifs présent par utilisateur sur le backend
+* Ecrire et lecture sur la base de données
 
 ## Utilisation de l'API
 
 #### Description détaillée : 
-En cliquant sur un bouton inscription, l'utilisateur a accès à une page contenant un formulaire avec différents champs (nom d'utilisateur, mot de passe, âge, email, etc) afin de pouvoir accéder aux différents fonctionnalités de l'application.
+
+Quand l'utilisateur accède à son profil, ce dernier peut voir tous les objectifs auxquels ce dernier s'est inscrit. A côté de chaque objectif, un logo d'oeil est disponible afin de permettre à l'utilisateur de le rendre visible ou non par les autres utilisateurs. Une fois l'oeil coché, une variable change en base de données afin de ne pas afficher cet objectif sur l'application et par conséquent de le rendre privé pour les autres.
 
 ## Librairies
 
 ## Impact sur la DB
 
+* Modification d'un champs dans la base de données
+
 # Découpage en tâches
+
+1) Lors de l'attribution d'objectifs pour des utilisateurs, ajouter un champs visible lors de la consultation de ce dernier sur notre profil.
+2) Lors du cochage de l'oeil, une valeur est changée en base de données rendant la visibilité sur cet objectif impossible.
