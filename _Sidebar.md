@@ -56,3 +56,4 @@
 17. [Résumés personnels](https://github.com/zCargan/Projet-int-gration/wiki/17.-R%C3%A9sum%C3%A9s-personnels)
 18. [US personnelles](https://github.com/zCargan/Projet-int-gration/wiki/18.-US-personnelles---vid%C3%A9os)
 19. [Vidéo + Screenshots](https://github.com/zCargan/Projet-int-gration/wiki/19.-Vid%C3%A9os-et-sreenshots-du-projet)
+20. [Bibliographie](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie)
