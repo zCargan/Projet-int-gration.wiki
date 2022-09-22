@@ -1,5 +1,3 @@
-US05 : En tant qu'utilisateur connecté, j'aimerais pouvoir ajouter mes objectifs privés à mon profil afin de pouvoir le personnaliser selon mes préférences.
-
 # Description, intérêt et objectif
 
 Ceci servira aux utilisateurs de rendre privé ses objectifs afin que tous les utilisateurs de la plateforme ne puissent pas voir quels sont ces derniers. Il est important que tous le monde se sent à l'aise avec les buts qu'il se fixe, et le moyen pour y arriver est de laisser la possibilité ou non à l'utilisateur de les montrer. Ainsi, aucune limite n'est définit quand aux objectifs que nous nous fixons, et nous pouvons donc essayer des objectifs qui nous semble impossible sans se sentir jugé. 
