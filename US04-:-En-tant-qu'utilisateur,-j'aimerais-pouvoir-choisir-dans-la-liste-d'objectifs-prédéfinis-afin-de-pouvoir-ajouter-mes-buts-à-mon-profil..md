@@ -2,12 +2,21 @@ US04 : En tant qu'utilisateur, j'aimerais pouvoir choisir dans la liste d'object
 
 # Description, intérêt et objectif
 
+L'objectif est de pouvoir créer ses propres objectifs afin de pouvoir personnalisé au maximum son profil. L'intérêt de cette dernière est de permettre une personnalisation maximum de l'application et d'aider l'utilisateur dans ses objectifs personnel. Ceci vise le dépassement de soit à tout prix.
+
 # Valeur pour le client
 
 # Critères d'acceptation
-* Formulaire fonctionnel
-* L'utilisateur doit pouvoir remplir le formulaire et le soumettre.
-* Le formulaire soumit parvient au serveur.
+
+* La liste d'objectifs prédéfinis est présent sur la base de données.
+* Les objectifs se charge sur la page des objectifs par défault.
+* Un utilisateur peut rajouter des objectifs à son profil afin de définir de nouveaux buts.
+* Une fois de nouveaux objectifs sélectionnés, ils sont enregistrés sur le profil de l'utilisateur
+* L'utilisateur peut consulter sa liste d'objectifs actifs.
+* L'utilisateur peut ajouter un objectif sur son profil
+* Tous nouveaux objectifs est introduit en base de données
+* Les nouveaux objectifs s'ajoutent à la liste par défaut des utilisateurs
+* Les nouveaux objectifs sont ajoutables aux profils des utilisateurs
 
 ## Validations fonctionnelles spécifiques à la US
 
@@ -19,17 +28,23 @@ US04 : En tant qu'utilisateur, j'aimerais pouvoir choisir dans la liste d'object
 
 ## Maquettes
 
+![new obj](https://user-images.githubusercontent.com/64102236/191755511-f7d2bf2d-7f55-47ff-af1e-173fa860d70c.png)
+
+
 # Dépendances techniques
 
 ## Prérequis
 
 * serveur backend fonctionnel.
 * Base de données fonctionnel.
+* Liste des objectifs présent sur le backend
+* écrire et lecture sur la base de données
 
 ## Utilisation de l'API
 
 #### Description détaillée : 
-En cliquant sur un bouton inscription, l'utilisateur a accès à une page contenant un formulaire avec différents champs (nom d'utilisateur, mot de passe, âge, email, etc) afin de pouvoir accéder aux différents fonctionnalités de l'application.
+
+Dans le menu des objectifs, nous trouvons la possibilités de créer un nouvel objectif (voir maquette). Une fois sur cette page, nous introduisons tous les champs demandés afin que ce dernier objectifs s'ajoutent à la liste de tous les objectifs déjà disponible.
 
 ## Librairies
 
