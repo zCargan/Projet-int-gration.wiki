@@ -15,16 +15,16 @@ Avoir accès à l'application afin de pouvoir se lancer ses objectifs
 
 * Formulaire fonctionnel
 * Vérification des champs introduits dans le formulaire
-* L'email soumise ne doit pas déjà être encodé en base de donnée afin de permettre la création de compte
+* L'email soumis ne doit pas déjà être encodé en base de données afin de permettre la création de compte
 * Le mot de passe du compte doit être suffisamment complexe 
 * (email de confirmation envoyé à l'adresse email renseignée)
 * L'utilisateur est au courant des champs obligatoires pour la création de leur compte
 * Tous les champs obligatoires doivent être remplis afin de confirmer la création du compte
-* Vérification des mots de passe (ils doivent tous les deux être semblable) 
+* Vérification des mots de passe (ils doivent tous les deux être semblables) 
 * L'utilisateur doit pouvoir remplir le formulaire et le soumettre.
 * La connexion à la base de données doit être établie
 * Le formulaire soumit parvient à la base de données.
-* Tous les champs sont enregistrées dans les bonnes tables de la base de données
+* Tous les champs sont enregistrés dans les bonnes tables de la base de données
 
 ## Validations fonctionnelles spécifiques à la US
 
