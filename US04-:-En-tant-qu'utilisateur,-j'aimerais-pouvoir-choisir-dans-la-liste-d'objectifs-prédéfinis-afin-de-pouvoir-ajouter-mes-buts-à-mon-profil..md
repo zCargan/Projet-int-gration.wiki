@@ -53,4 +53,12 @@ Une fois tous les champs remplis (et donc validés), nous consultons la liste de
 
 ## Impact sur la DB
 
+* Ajout d'objectifs dans la table des objectifs de la base de données
+
 # Découpage en tâches
+
+1) Récupérer les champs du formulaire en backend avant de les transmettre à la base de données.
+2) Vérifier les champs du formulaire afin de vérifier qu'ils soient bien conformes à nos attentes.
+3) Préparer la requête afin d'introduire les champs dans la base de données.
+4) Les données du nouvel objectif sont bien introduit dans les champs de la table en base de données
+5) Le nouvel objectif est disponible par tous le monde dans l'onglet "Objectif"
