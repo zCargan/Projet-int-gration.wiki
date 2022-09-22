@@ -1,4 +1,4 @@
-### Membres du groupe + nom du projet + idée du projet
+### Membres du groupe
 
 * Mathieu Leclercq
 * Logan Carlier
@@ -8,7 +8,11 @@
 * Thomas Blervaque
 * Mickael Parfondry
 
+### Nom du projet
+
 NewMe
+
+### Idée du projet
 
 NewMe est une application dans le but d'aider nos utilisateurs à prendre des nouvelles habitudes et/ou améliorer celles déjà en place. Grâce à un système de carte, l'utilisateur peut voir les personnes ayant les mêmes objectifs et peuvent donc communiquer ensemble pour s'entraider !
 
