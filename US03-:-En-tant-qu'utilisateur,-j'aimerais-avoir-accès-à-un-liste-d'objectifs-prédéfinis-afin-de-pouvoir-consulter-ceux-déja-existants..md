@@ -1,13 +1,18 @@
-US03 : En tant qu'utilisateur, j'aimerais avoir accès à un liste d'objectifs prédéfinis afin de pouvoir consulter ceux déja existants.
+US03 : En tant qu'utilisateur, j'aimerais avoir accès à un liste d'objectifs prédéfinis afin de pouvoir consulter ceux déjà existants.
 
 # Description, intérêt et objectif
+
+Cette user story permettra aux nouveaux utilisateurs ou personnes recherchant de nouveaux objectifs. L'intérêt de cette dernière est de pousser les utilisateurs moins motivés ou à cours d'idées de trouver de nouveaux objectifs afin de forcer le dépassement de soi. Ainsi les utilisateurs reprendront confiance en eux grâce à cette application forçant la progression et l'entraide.
 
 # Valeur pour le client
 
 # Critères d'acceptation
-* Formulaire fonctionnel
-* L'utilisateur doit pouvoir remplir le formulaire et le soumettre.
-* Le formulaire soumit parvient au serveur.
+
+* La liste d'objectifs prédéfinis est présent sur la base de données.
+* Les objectifs se charge sur la page des objectifs par défault.
+* Un utilisateur peut rajouter des objectifs à son profil afin de définir de nouveaux buts.
+* Une fois de nouveaux objectifs sélectionnés, ils sont enregistrés sur le profil de l'utilisateur 
+* L'utilisateur peut consulter sa liste d'objectifs actifs.
 
 ## Validations fonctionnelles spécifiques à la US
 
@@ -25,14 +30,19 @@ US03 : En tant qu'utilisateur, j'aimerais avoir accès à un liste d'objectifs p
 
 * serveur backend fonctionnel.
 * Base de données fonctionnel.
+* Liste des objectifs présent sur le backend
+* écrire et lecture sur la base de données
 
 ## Utilisation de l'API
 
 #### Description détaillée : 
-En cliquant sur un bouton inscription, l'utilisateur a accès à une page contenant un formulaire avec différents champs (nom d'utilisateur, mot de passe, âge, email, etc) afin de pouvoir accéder aux différents fonctionnalités de l'application.
+
+En étant présent sur son profil, l'utilisateur peut voir tous les objectifs disponibles et peut choisir permis ceux ci lesquels il désire ajouter à ses buts. Une croix sera disponible à coté de chaque objectif afin de les ajouter. Une fois la croix cochée, les objectifs s'ajoutent à ceux déjà présent sur le profil de l'utilisateur.
 
 ## Librairies
 
 ## Impact sur la DB
+
+* Modification de l'attribution des objectifs en rajoutant l'utilisateurs dans les objectifs séléctionnés.
 
 # Découpage en tâches
