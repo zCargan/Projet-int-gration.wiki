@@ -35,4 +35,6 @@ En cliquant sur un bouton inscription, l'utilisateur a accès à une page conten
 
 ## Impact sur la DB
 
+* La création d'un user impactera les tables liées à ce dernier : 
+
 # Découpage en tâches
