@@ -46,6 +46,9 @@ L'objectif est de pouvoir créer ses propres objectifs afin de pouvoir personnal
 
 Dans le menu des objectifs, nous trouvons la possibilités de créer un nouvel objectif (voir maquette). Une fois sur cette page, nous introduisons tous les champs demandés afin que ce dernier objectifs s'ajoutent à la liste de tous les objectifs déjà disponible.
 
+Une fois tous les champs remplis (et donc validés), nous consultons la liste des mots interdit afin de voir si aucun objectifs malsaint ou déplacer n'a été encoder dans le formulaire. Si rien n'est à signalé, tous les champs de ce dernier est enregistré dans la base de données et disponible chez tous les utilisateurs afin de personnalisé son profil.
+
+
 ## Librairies
 
 ## Impact sur la DB
