@@ -40,7 +40,7 @@
    - [API](https://github.com/zCargan/Projet-int-gration/wiki/08.-Architecture---Sch%C3%A9mas#pr%C3%A9senter-votre-api-sil-y-en-a-avec-lien-vers-la-documentation)
    - [Fonctionnement](https://github.com/zCargan/Projet-int-gration/wiki/08.-Architecture---Sch%C3%A9mas#expliquer-tout-fonctionnement-int%C3%A9ressant-au-sein-de-votre-projet-)
    - [Configurations](https://github.com/zCargan/Projet-int-gration/wiki/08.-Architecture---Sch%C3%A9mas#quels-sont-vos-configurations--fichiers-de-config-%C3%A0-mettre-dans-le-git-attention-aux-donn%C3%A9es-sensibles)
-   - [Schémas utiles](https://github.com/zCargan/Projet-int-gration/wiki/08.-Architecture---Sch%C3%A9mas#quels-sont-vos-configurations--fichiers-de-config-%C3%A0-mettre-dans-le-git-attention-aux-donn%C3%A9es-sensibles)
+   - [Schémas utiles](https://github.com/zCargan/Projet-int-gration/wiki/08.-Architecture---Sch%C3%A9mas#ne-pas-oublier-de-fournir-les-schemas-utiles-db-uml-%C3%A9lectronique-r%C3%A9seau-)
 9. [Testing](https://github.com/zCargan/Projet-int-gration/wiki/09.-Testing)
    - [Tests Unitaires](https://github.com/zCargan/Projet-int-gration/wiki/09.-Testing#test-unitaires--code-coverage)
    - [Tests d'intégration](https://github.com/zCargan/Projet-int-gration/wiki/09.-Testing#tests-dint%C3%A9gration)
