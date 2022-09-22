@@ -2,12 +2,15 @@ US05 : En tant qu'utilisateur connecté, j'aimerais pouvoir ajouter mes objectif
 
 # Description, intérêt et objectif
 
+Ceci servira aux utilisateurs de rendre privé ses objectifs afin que tous les utilisateurs de la plateforme ne puissent pas voir quels sont ces derniers. Il est important que tous le monde se sent à l'aise avec les buts qu'il se fixe, et le moyen pour y arriver est de laisser la possibilité ou non à l'utilisateur de les montrer. Ainsi, aucune limite n'est définit quand aux objectifs que nous nous fixons, et nous pouvons donc essayer des objectifs qui nous semble impossible sans se sentir jugé. 
+
 # Valeur pour le client
 
 # Critères d'acceptation
-* Formulaire fonctionnel
-* L'utilisateur doit pouvoir remplir le formulaire et le soumettre.
-* Le formulaire soumit parvient au serveur.
+
+* La liste des objectifs définit par le client est présent sur son profil
+* L'utilisateur disposent de la possibilité, en se rendant sur son profil, de rendre visible ou non ses objectifs
+* Si un objectif est sélectionné en non-visible, seul l'utilisateur peut voir cet objectif
 
 ## Validations fonctionnelles spécifiques à la US
 
