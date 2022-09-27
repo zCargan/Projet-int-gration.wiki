@@ -4,6 +4,8 @@ Ceci servira aux utilisateurs de rendre privé ses objectifs afin que tous les u
 
 # Valeur pour le client
 
+Cette US est assez importante car elle ajoute la possibilité de créer ses propres objectifs, ce qui en fait une fonctionnalité indispensable pour le client
+
 # Critères d'acceptation
 
 * La liste des objectifs définit par le client est présent sur son profil
@@ -19,6 +21,8 @@ Ceci servira aux utilisateurs de rendre privé ses objectifs afin que tous les u
 ## Emplacement
 
 ## Maquettes
+
+![image](https://user-images.githubusercontent.com/71380249/192485075-bc0bc429-bd0a-4139-b0da-c55a2266f1dd.png)
 
 # Dépendances techniques
 
