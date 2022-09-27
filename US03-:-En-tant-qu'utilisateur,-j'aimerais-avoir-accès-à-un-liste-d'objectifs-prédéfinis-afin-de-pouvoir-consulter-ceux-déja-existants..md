@@ -24,6 +24,8 @@ Cette user story permettra aux nouveaux utilisateurs ou personnes recherchant de
 
 ## Maquettes
 
+![image](https://user-images.githubusercontent.com/71380249/192482709-9bb36fa3-c6f5-4874-ba9a-add2fde4989a.png)
+
 # Dépendances techniques
 
 ## Prérequis
