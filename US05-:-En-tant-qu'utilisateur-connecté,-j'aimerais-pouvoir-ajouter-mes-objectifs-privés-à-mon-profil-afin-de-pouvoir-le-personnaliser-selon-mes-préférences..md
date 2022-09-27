@@ -11,6 +11,8 @@ Cette US est assez importante car elle ajoute la possibilité de créer ses prop
 * La liste des objectifs définit par le client est présent sur son profil
 * L'utilisateur disposent de la possibilité, en se rendant sur son profil, de rendre visible ou non ses objectifs
 * Si un objectif est sélectionné en non-visible, seul l'utilisateur peut voir cet objectif
+* Si l'utilisateur se rend dans l'onglet "Objectifs", il peut voir le bouton "Créer un objectif personnel"
+* Si l'utilisateur clique sur ce bouton, il est dirigé vers une page où il peut créer son propre objectif
 
 ## Validations fonctionnelles spécifiques à la US
 
