@@ -6,10 +6,12 @@ Cette user story permettra aux nouveaux utilisateurs ou personnes recherchant de
 
 # Valeur pour le client
 
+Cette US est la base de notre projet car celui-ci est une gestion des habitudes, nous la considérerons comme la plus importante des US pour notre client
+
 # Critères d'acceptation
 
 * La liste d'objectifs prédéfinis est présent sur la base de données.
-* Les objectifs se charge sur la page des objectifs par défault.
+* Les objectifs se charge sur la page des objectifs par défaut.
 * Un utilisateur peut rajouter des objectifs à son profil afin de définir de nouveaux buts.
 * Une fois de nouveaux objectifs sélectionnés, ils sont enregistrés sur le profil de l'utilisateur 
 * L'utilisateur peut consulter sa liste d'objectifs actifs.
