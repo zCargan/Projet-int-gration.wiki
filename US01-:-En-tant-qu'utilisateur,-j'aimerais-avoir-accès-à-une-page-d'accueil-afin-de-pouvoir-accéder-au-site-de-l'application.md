@@ -2,38 +2,53 @@ US01 : En tant qu'utilisateur, j'aimerais avoir accès à une page d'accueil afi
 
 # Description, intérêt et objectif
 
+Cette User Story permettra aux utilisateurs de se rendre sur notre application et d'accéder à nos fonctionnalités grâce au site internet
+
 # Valeur pour le client
 
+Cette User Story ajoutera l'accès au site pour les utilisateurs 
+
 # Critères d'acceptation
-* Formulaire fonctionnel
-* L'utilisateur doit pouvoir remplir le formulaire et le soumettre.
-* Le formulaire soumit parvient au serveur.
+* Le site doit être accessible
+* Le site possède une page d'accueil
 
 ## Validations fonctionnelles spécifiques à la US
 
+* Quand l'utilisateur rejoint l'adresse www.newme.com, il a accès à la page d'accueil.
+
 ## Validations génériques
+
+* Le taux de couverture de test de la US est supérieur à 80%
+* Les autres membres du groupe ont validé l'US
+* Le client a pris connaissance du résultat final et l'a validée
 
 # Apparence / Layout
 
 ## Emplacement
 
+Le site sera normalement accessible grâce à l'adresse www.newme.com
+
 ## Maquettes
+![image](https://user-images.githubusercontent.com/71380249/192777806-123b1c8f-142a-4e41-9764-5d412e21ce4f.png)
 
 # Dépendances techniques
 
 ## Prérequis
 
-* serveur backend fonctionnel.
-* Base de données fonctionnel.
+Il n'y a pas de prérequis pour cette US
 
 ## Utilisation de l'API
 
+Cette US n'utilisera pas encore l'API
+
 #### Description détaillée : 
-En cliquant sur un bouton inscription, l'utilisateur a accès à une page contenant un formulaire avec différents champs (nom d'utilisateur, mot de passe, âge, email, etc) afin de pouvoir accéder aux différents fonctionnalités de l'application.
+En se rendant sur le site grâce à l'adresse de celui-ci, l'utilisateur a accès à une page d'accueil avec différents boutons (Home, Objectifs, Carte, Profil) 
 
 ## Librairies
-
+- React
 ## Impact sur la DB
 
-# Découpage en tâches
+Il n'y aura aucun impact sur la DB
 
+# Découpage en tâches
+- Création de la page 
