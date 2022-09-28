@@ -1,4 +1,4 @@
-US03 : En tant qu'utilisateur, j'aimerais avoir accès à un liste d'objectifs prédéfinis afin de pouvoir consulter ceux déjà existants.
+US02 : En tant qu'utilisateur, j'aimerais avoir accès à un liste d'objectifs prédéfinis afin de pouvoir consulter ceux déjà existants.
 
 # Description, intérêt et objectif
 
