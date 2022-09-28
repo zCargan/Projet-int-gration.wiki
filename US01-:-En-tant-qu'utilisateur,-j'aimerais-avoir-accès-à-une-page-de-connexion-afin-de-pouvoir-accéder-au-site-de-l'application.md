@@ -1,7 +1,5 @@
 US01 : En tant qu'utilisateur, j'aimerais avoir accès à une page de connexion afin de pouvoir accéder au site de l'application
 
-US11 : En tant qu'utilisateur connecté, j'aimerais avoir accès à la liste de personnes dans ma ville ayant les mêmes objectifs que moi afin de trouver de nouvelles personnes.
-
 # Description, intérêt et objectif
 
 # Valeur pour le client
