@@ -1,4 +1,4 @@
-US10 : En tant qu'utilisateur connecté, j'aimerais avoir accès à la liste de personnes dans ma ville ayant les mêmes objectifs que moi afin de trouver de nouvelles personnes.
+US11 : En tant qu'utilisateur connecté, j'aimerais avoir accès à la liste de personnes dans ma ville ayant les mêmes objectifs que moi afin de trouver de nouvelles personnes.
 
 # Description, intérêt et objectif
 
