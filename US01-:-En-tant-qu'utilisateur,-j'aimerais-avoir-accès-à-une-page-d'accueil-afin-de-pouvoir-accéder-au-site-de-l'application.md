@@ -1,4 +1,4 @@
-US01 : En tant qu'utilisateur, j'aimerais avoir accès à une page de connexion afin de pouvoir accéder au site de l'application
+US01 : En tant qu'utilisateur, j'aimerais avoir accès à une page d'accueil afin de pouvoir accéder au site de l'application
 
 # Description, intérêt et objectif
 
