@@ -1,4 +1,4 @@
-US09 : En tant qu'utilisateur connecté, j'aimerais trouver des gens proches de chez moi peu importe les objectifs personnels de ceux ci afin d'essayer de nouveaux objectifs.
+US10 : En tant qu'utilisateur connecté, j'aimerais trouver des gens proches de chez moi peu importe les objectifs personnels de ceux ci afin d'essayer de nouveaux objectifs.
 
 # Description, intérêt et objectif
 
