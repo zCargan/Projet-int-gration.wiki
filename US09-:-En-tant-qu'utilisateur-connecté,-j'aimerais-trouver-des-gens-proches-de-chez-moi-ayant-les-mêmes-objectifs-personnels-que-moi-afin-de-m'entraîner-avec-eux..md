@@ -1,4 +1,4 @@
-US08 : En tant qu'utilisateur connecté, j'aimerais trouver des gens proches de chez moi ayant les mêmes objectifs personnels que moi afin de m'entraîner avec eux.
+US09 : En tant qu'utilisateur connecté, j'aimerais trouver des gens proches de chez moi ayant les mêmes objectifs personnels que moi afin de m'entraîner avec eux.
 
 # Description, intérêt et objectif
 
