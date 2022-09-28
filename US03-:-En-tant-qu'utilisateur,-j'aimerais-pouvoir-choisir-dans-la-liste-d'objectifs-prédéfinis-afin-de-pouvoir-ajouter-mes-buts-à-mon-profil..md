@@ -2,9 +2,11 @@ US03 : En tant qu'utilisateur, j'aimerais pouvoir choisir dans la liste d'object
 
 # Description, intérêt et objectif
 
-L'objectif est de pouvoir créer ses propres objectifs afin de pouvoir personnalisé au maximum son profil. L'intérêt de cette dernière est de permettre une personnalisation maximum de l'application et d'aider l'utilisateur dans ses objectifs personnel. Ceci vise le dépassement de soit à tout prix.
+L'utilisateur peut interagir avec les objectifs déjà présent sur le site afin de les ajouter dans ses objectifs personnel. Une interface est mis en place pour permettre à l'utilisateur d'effectuer cet ajout. L'utilisateur pourra ainsi ajouter ce qu'il décide de pertinent dans sa liste des objectifs. L'intérêt de cette dernière est de permettre une personnalisation maximum de l'application et d'aider l'utilisateur dans ses objectifs personnel. Ceci vise le dépassement de soit à tout prix.
 
 # Valeur pour le client
+
+Le produit comportera de l'interactivité et permettra aux utilisateurs de pouvoir personnaliser les services offert par le site à ses besoins. 
 
 # Critères d'acceptation
 
@@ -15,12 +17,20 @@ L'objectif est de pouvoir créer ses propres objectifs afin de pouvoir personnal
 * L'utilisateur peut consulter sa liste d'objectifs actifs.
 * L'utilisateur peut ajouter un objectif sur son profil
 * Tous nouveaux objectifs est introduit en base de données
-* Les nouveaux objectifs s'ajoutent à la liste par défaut des utilisateurs
-* Les nouveaux objectifs sont ajoutables aux profils des utilisateurs
+* (Les nouveaux objectifs s'ajoutent à la liste par défaut des utilisateurs) (pour plus tard)
+* (Les nouveaux objectifs sont ajoutables aux profils des utilisateurs) (pour plus tard)
 
 ## Validations fonctionnelles spécifiques à la US
 
+* Une interface est disponible pour que l'utilisateur puisse ajouter l'objectif à ses objectifs personnels
+* Les objectifs ainsi ajoutés sont visibles sur son profil.
+* Lorsqu'un objectif est déjà dans la liste des objectifs de l'utilisateur il ne peut plus le rajouter une seconde fois.
+
 ## Validations génériques
+
+* Le taux de couverture de test de la US est supérieur à 80%
+* Les autres membres du groupe ont validé l'US
+* Le client a pris connaissance du résultat final et l'a validée
 
 # Apparence / Layout
 
