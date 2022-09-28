@@ -1,4 +1,4 @@
-US06 : En tant qu'utilisateur connecté, j'aimerais avoir la possibilité de rendre public privé mes objectifs personnels afin de les rendre visibles ou non par les autres utilisateurs.
+US07 : En tant qu'utilisateur connecté, j'aimerais avoir la possibilité de rendre public privé mes objectifs personnels afin de les rendre visibles ou non par les autres utilisateurs.
 
 # Description, intérêt et objectif
 
