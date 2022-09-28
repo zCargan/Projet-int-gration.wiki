@@ -1,4 +1,4 @@
-US02 : En tant qu'utilisateur, j'aimerais pouvoir avoir une fenêtre de connexion afin de pouvoir me connecter à l'application.
+US05 : En tant qu'utilisateur, j'aimerais pouvoir avoir une fenêtre de connexion afin de pouvoir me connecter à l'application.
 
 # Description, intérêt et objectif
 
