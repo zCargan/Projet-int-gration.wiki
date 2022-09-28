@@ -1,4 +1,4 @@
-US07 : En tant qu'utilisateur connecté, j'aimerais pouvoir proposer de nouveaux objectifs afin de compléter la liste prédéfinis.
+US08 : En tant qu'utilisateur connecté, j'aimerais pouvoir proposer de nouveaux objectifs afin de compléter la liste prédéfinis.
 
 # Description, intérêt et objectif
 
