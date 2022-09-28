@@ -1,4 +1,4 @@
-US01 : En tant qu'utilisateur, j'aimerais pouvoir me créer un compte afin de pouvoir utiliser l'application.
+US04 : En tant qu'utilisateur, j'aimerais pouvoir me créer un compte afin de pouvoir utiliser l'application.
 
 # Description, intérêt et objectif
 
