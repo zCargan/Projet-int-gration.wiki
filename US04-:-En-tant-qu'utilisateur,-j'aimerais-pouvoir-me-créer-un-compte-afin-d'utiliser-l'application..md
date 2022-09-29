@@ -1,8 +1,8 @@
-US04 : En tant qu'utilisateur, j'aimerais pouvoir me créer un compte afin de pouvoir utiliser l'application.
+US04 : En tant qu'utilisateur, j'aimerais pouvoir me créer un compte afin d'utiliser l'application.
 
 # Description, intérêt et objectif
 
-La valeur de cette US est, comme son nom l'indique, de pouvoir se créer un compte afin de pouvoir utiliser l'application. 
+La valeur de cette US est, comme son nom l'indique, de pouvoir se créer un compte afin d'utiliser l'application. 
 
 Les données requises sont :  
 
