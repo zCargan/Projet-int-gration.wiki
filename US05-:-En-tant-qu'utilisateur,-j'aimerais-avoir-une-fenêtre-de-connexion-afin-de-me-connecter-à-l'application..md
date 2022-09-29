@@ -4,7 +4,7 @@ US05 : En tant qu'utilisateur, j'aimerais avoir une fenêtre de connexion afin d
 
 Grâce à cette User Story, l'utilisateur aura la possibilité de se créer un compte ou de ce connecter via la fenêtre de connexion. L'intérêt pour l'utilisateur est d'avoir de manière simplifier accès à la création de compte.
 
-En haut de la page à droite, nous retrouvons un logo d'utilisateur sur lequel nous pouvons soit nous connecté, soit se créer un compte. En cliquant sur "se connecter", nous arrivons sur un formulaire sur lequel nous devons remplir tous les champs requis afin de se connecter.
+En haut de la page à droite, nous retrouvons un logo d'utilisateur sur lequel nous pouvons soit nous connecter, soit se créer un compte. En cliquant sur "se connecter", nous arrivons sur un formulaire sur lequel nous devons remplir tous les champs requis afin de se connecter.
 
 Les champs demandés seront :
 
@@ -13,10 +13,9 @@ Les champs demandés seront :
 
 Une option "Mot de passe oublié?" est disponible en bas de la page du formulaire afin de pouvoir changer son mot de passe en cas d'oubli.
 
-L'objectif est de pouvoir soit se connecter soit de se créer un compte afin d'avoir accès à l'application
+L'objectif est de pouvoir soit se connecter soit se créer un compte afin d'avoir accès à l'application
 
 # Valeur pour le client
-
 
 Avoir accès à l'application afin de pouvoir se lancer ses objectifs, et pouvoir définir ses buts journaliers/Hebdomadaires/mensuels
 
@@ -31,7 +30,6 @@ Avoir accès à l'application afin de pouvoir se lancer ses objectifs, et pouvoi
 * Tous les champs obligatoires doivent être remplis afin de confirmer la création du compte
 * Vérification des mots de passe (ils doivent tous les deux être semblables) 
 * L'utilisateur doit pouvoir remplir le formulaire et le soumettre.
-* La connexion à la base de données doit être établie
 * Le formulaire soumit parvient à la base de données.
 * Tous les champs sont enregistrés dans les bonnes tables de la base de données
 
@@ -53,6 +51,7 @@ Avoir accès à l'application afin de pouvoir se lancer ses objectifs, et pouvoi
 * Base de données fonctionnel.
 * Ecriture sur la base de données
 * lecture sur la base de données
+* La connexion à la base de données doit être établie
 
 ## Utilisation de l'API
 
