@@ -12,14 +12,14 @@ Cette US est la base de notre projet car celui-ci est une gestion des habitudes,
 
 * La liste d'objectifs prédéfinis est présent sur la base de données.
 * Les objectifs se charge sur la page des objectifs par défaut.
-* Un utilisateur peut rajouter des objectifs à son profil afin de définir de nouveaux buts.
-* Une fois de nouveaux objectifs sélectionnés, ils sont enregistrés sur le profil de l'utilisateur 
-* L'utilisateur peut consulter sa liste d'objectifs actifs.
 
 ## Validations fonctionnelles spécifiques à la US
+* L'utilisateur dispose d'accès à une page où les différents objectifs sont affichés
 
 ## Validations génériques
-
+* Le taux de couverture de test de la US est supérieur à 80%
+* Les autres membres du groupe ont validé l'US
+* Le client a pris connaissance du résultat final et l'a validée
 # Apparence / Layout
 
 ## Emplacement
