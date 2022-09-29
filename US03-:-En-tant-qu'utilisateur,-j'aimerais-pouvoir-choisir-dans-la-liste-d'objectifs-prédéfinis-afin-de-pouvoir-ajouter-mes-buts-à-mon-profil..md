@@ -2,7 +2,7 @@ US03 : En tant qu'utilisateur, j'aimerais pouvoir choisir dans la liste d'object
 
 # Description, intérêt et objectif
 
-L'utilisateur peut interagir avec les objectifs déjà présent sur le site afin de les ajouter dans ses objectifs personnel. Une interface est mis en place pour permettre à l'utilisateur d'effectuer cet ajout. L'utilisateur pourra ainsi ajouter ce qu'il décide de pertinent dans sa liste des objectifs. L'intérêt de cette dernière est de permettre une personnalisation maximum de l'application et d'aider l'utilisateur dans ses objectifs personnel. Ceci vise le dépassement de soit à tout prix.
+L'utilisateur peut interagir avec les objectifs déjà présent sur le site afin de les ajouter dans ses objectifs personnels. Une interface est mis en place pour permettre à l'utilisateur d'effectuer cet ajout. L'utilisateur pourra ainsi ajouter ce qu'il décide de pertinent dans sa liste des objectifs. L'intérêt de cette dernière est de permettre une personnalisation maximum de l'application et d'aider l'utilisateur dans ses objectifs personnels. Ceci vise le dépassement de soit à tout prix.
 
 # Valeur pour le client
 
