@@ -2,6 +2,20 @@ US04 : En tant qu'utilisateur, j'aimerais pouvoir me créer un compte afin de po
 
 # Description, intérêt et objectif
 
+La valeur de cette US est, comme son nom l'indique, de pouvoir se créer un compte afin de pouvoir utiliser l'application. 
+
+Les données requises sont :  
+
+* Nom d'utilisateur
+* Prénom d'utilisateur
+* Adresse email utilisateur
+* Mot de passe
+
+Une fois la tentative de création de compte envoyé, le backend vérifie en base de données si l'adresse email est déjà utilisée. Si oui, la création du compte est impossible et l'utilisateur est informé que cette adresse est déjà utilisée.
+
+En haut de la page à droite, nous retrouvons un logo d'utilisateur sur lequel nous pouvons soit nous connecté, soit se créer un compte. En cliquant sur créer un compte, nous arrivons sur un formulaire sur lequel nous devons remplir tous les champs requis afin de finaliser l'inscription.
+
+
 # Valeur pour le client
 
 # Critères d'acceptation
@@ -10,6 +24,10 @@ US04 : En tant qu'utilisateur, j'aimerais pouvoir me créer un compte afin de po
 * Le formulaire soumit parvient au serveur.
 
 ## Validations fonctionnelles spécifiques à la US
+
+* Le compte utilisateur est créé une fois le formulaire soumis et les champs valides
+* En cas d'adresse email déjà utilisée, le backend vérifie si l'adresse email est déjà présente en base de données et informe l'utilisateur si c'est le cas, demandant de rentrer une autre adresse email.
+* Confirmation de la création du compte lorsque ceci est réussi
 
 ## Validations génériques
 
@@ -25,6 +43,8 @@ US04 : En tant qu'utilisateur, j'aimerais pouvoir me créer un compte afin de po
 
 * serveur backend fonctionnel.
 * Base de données fonctionnel.
+* Ecriture en base de données 
+* Lecture en base de données
 
 ## Utilisation de l'API
 
@@ -35,6 +55,13 @@ En cliquant sur un bouton inscription, l'utilisateur a accès à une page conten
 
 ## Impact sur la DB
 
-* La création d'un user impactera les tables liées à ce dernier : 
+* La création d'un user impactera les tables liées à ce dernier : la table utilisateur qui contiendra tous les champs lié aux utilisateurs (email, nom, prénom, email)
 
 # Découpage en tâches
+
+* Page d'accueil frontend disponible
+* Icone cliquable en haut à droite de la page d'accueil
+* Formulaire accessible en cliquant sur l'icone en haut à droite et en cliquant sur "Se créer un compte"
+* Vérification des champs introduits afin de s'assurer des données introduites 
+* Enregistrement des données en base de données
+* Confirmation de la création du compte
