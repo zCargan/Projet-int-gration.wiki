@@ -16,6 +16,7 @@ En haut de la page à droite, nous retrouvons un logo d'utilisateur sur lequel n
 
 Une fois la tentative de création de compte envoyé, le backend vérifie en base de données si l'adresse email est déjà utilisée. Si oui, la création du compte est impossible et l'utilisateur est informé que cette adresse est déjà utilisée.
 
+Il doit de fait par la suite renseigner une autre adresse email afin de valider son compte
 
 # Valeur pour le client
 
