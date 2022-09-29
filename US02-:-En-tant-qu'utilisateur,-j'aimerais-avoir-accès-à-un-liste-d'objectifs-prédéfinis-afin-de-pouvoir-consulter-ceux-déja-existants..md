@@ -12,7 +12,6 @@ Cette US est la base de notre projet car celui-ci est une gestion des habitudes,
 
 * La liste d'objectifs prédéfinis est présent sur la base de données.
 * Les objectifs se charge sur la page des objectifs par défaut.
-* + detaillé dans la manière d'intéragir avec la page
 
 ## Validations fonctionnelles spécifiques à la US
 * L'utilisateur dispose d'accès à une page où les différents objectifs sont affichés
