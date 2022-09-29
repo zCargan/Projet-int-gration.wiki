@@ -11,9 +11,10 @@ Les données requises sont :
 * Adresse email utilisateur
 * Mot de passe
 
-Une fois la tentative de création de compte envoyé, le backend vérifie en base de données si l'adresse email est déjà utilisée. Si oui, la création du compte est impossible et l'utilisateur est informé que cette adresse est déjà utilisée.
-
 En haut de la page à droite, nous retrouvons un logo d'utilisateur sur lequel nous pouvons soit nous connecté, soit se créer un compte. En cliquant sur créer un compte, nous arrivons sur un formulaire sur lequel nous devons remplir tous les champs requis afin de finaliser l'inscription.
+
+
+Une fois la tentative de création de compte envoyé, le backend vérifie en base de données si l'adresse email est déjà utilisée. Si oui, la création du compte est impossible et l'utilisateur est informé que cette adresse est déjà utilisée.
 
 
 # Valeur pour le client
