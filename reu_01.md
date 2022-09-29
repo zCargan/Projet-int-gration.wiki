@@ -1,10 +1,10 @@
-# questions préparées pour la réunion : 
+# Questions préparées pour la réunion : 
 
 - Quels sont les envies/besoins du client vis a vis des cette application ? 
 - Quel est l'objectif de ce sprint ? 
 - Définir le MVP
 
-# résumé de la réunion
+# Résumé de la réunion
 
 Le client a besoin d'une application permetant de tracker ses bonnes habitudes quelles qu'elles soient et de pouvoir en rajouter des personnalisées à tout moment. il désire aussi pouvoir utiliser des capteurs pour tracker et visualiser tout un tas de données de santé.<br><br>
 
