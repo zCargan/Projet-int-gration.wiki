@@ -35,7 +35,7 @@ Cette US est la base de notre projet car celui-ci est une gestion des habitudes,
 * serveur backend fonctionnel.
 * Base de données fonctionnel.
 * Liste des objectifs présent sur le backend
-* écrire et lecture sur la base de données
+* Lecture sur la base de données
 
 ## Utilisation de l'API
 
@@ -47,11 +47,10 @@ En étant présent sur son profil, l'utilisateur peut voir tous les objectifs di
 
 ## Impact sur la DB
 
-* Modification de l'attribution des objectifs en rajoutant l'utilisateurs dans les objectifs séléctionnés.
+* Lecture sur la DB pour afficher les objectifs
 
 # Découpage en tâches
 
 1) Créer la liste des objectifs sur la base de données
 2) Récupération des objectifs depuis la base de données
 3) Affichage des objectifs dans la page frontend prévue à cet effet
-4) Modification en base de données indiquant les utilisateurs ayant sélectionnés ces objectifs
