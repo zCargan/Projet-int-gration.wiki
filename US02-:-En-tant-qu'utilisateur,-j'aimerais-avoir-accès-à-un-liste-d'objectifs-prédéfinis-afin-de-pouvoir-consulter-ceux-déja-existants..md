@@ -34,7 +34,7 @@ Cette US est la base de notre projet car celui-ci est une gestion des habitudes,
 
 * serveur backend fonctionnel.
 * Base de données fonctionnel.
-* Liste des objectifs présent sur le backend
+* Liste des objectifs présent sur la base de données
 * Lecture sur la base de données
 
 ## Utilisation de l'API
