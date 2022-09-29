@@ -2,7 +2,8 @@ US01 : En tant qu'utilisateur, j'aimerais avoir accès à une page d'accueil afi
 
 # Description, intérêt et objectif
 
-Cette User Story permettra aux utilisateurs de se rendre sur notre application et d'accéder à nos fonctionnalités grâce au site internet. Il aura accès à des boutons "Home", "Carte", "Objectifs" et "Profil" dans une barre de navigation verticale sur la gauche de l'écran mais ceux-ci ne feront encore rien. Il y aura aussi un bouton en haut à droite pour se connecter mais celui-là non plus n'est pas encore implémenté
+Cette User Story permettra aux utilisateurs de se rendre sur notre application et d'accéder à nos fonctionnalités grâce au site internet. 
+En accédant à la page d'acceuil, l'utilisateur trouvera les boutons non fonctionnels : "Home", "Carte", "Objectifs" et "Profil" dans une barre de navigation verticale sur la gauche de l'écran mais ceux-ci ne feront encore rien. Il y aura aussi un bouton en haut à droite pour se connecter mais celui-là non plus n'est pas encore implémenté
 
 # Valeur pour le client
 
