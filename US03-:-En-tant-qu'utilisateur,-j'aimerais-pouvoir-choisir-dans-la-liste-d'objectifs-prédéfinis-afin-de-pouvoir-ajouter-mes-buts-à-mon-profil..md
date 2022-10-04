@@ -2,26 +2,22 @@ US03 : En tant qu'utilisateur, j'aimerais pouvoir choisir dans la liste d'object
 
 # Description, intérêt et objectif
 
-L'utilisateur peut interagir avec les objectifs déjà présent sur le site afin de les ajouter dans ses objectifs personnels. Une interface est mis en place pour permettre à l'utilisateur d'effectuer cet ajout. L'utilisateur pourra ainsi ajouter ce qu'il décide de pertinent dans sa liste des objectifs. L'intérêt de cette dernière est de permettre une personnalisation maximum de l'application et d'aider l'utilisateur dans ses objectifs personnels. Ceci vise le dépassement de soit à tout prix.
+L'utilisateur a accès dans l'onglet objectifs à la liste des objectifs présents dans la base de données. Sur cette page la liste des objectifs est affichée. Sur chaque objectifs un bouton "+" est présent dans le coin supérieur gauche de cet objectifs. Si l'utilisateur appui sur ce bouton l'objectif est ajouté à sa liste d'objectifs personnels. Si un objectif se retrouve déjà dans la liste des objectifs personnels de l'utilisateur alors le bouton "+" n'est plus affiché (car l'objectif a déjà été rajouté dans la liste des objectifs personnels).
+La liste des objectifs personnels d'un utilisateur se retrouve dans son profil, un onglet profil est disponible sur la bar des menus. En cliquant dessus l'utilisateur retrouvera sur son écran la liste de tout ses objectifs personnels.
 
 # Valeur pour le client
 
-Le produit comportera de l'interactivité et permettra aux utilisateurs de pouvoir personnaliser les services offert par le site à ses besoins. 
+Les clients pourront ajouter les objectifs qui les intéressent à leurs profils.   
 
 # Critères d'acceptation
 
-* La liste d'objectifs prédéfinis est présent sur la base de données.
-* Les objectifs se charge sur la page des objectifs par défault.
-* Un utilisateur peut rajouter des objectifs à son profil afin de définir de nouveaux buts.
-* Une fois de nouveaux objectifs sélectionnés, ils sont enregistrés sur le profil de l'utilisateur
-* L'utilisateur peut consulter sa liste d'objectifs actifs.
-* L'utilisateur peut ajouter un objectif sur son profil
-* Tous nouveaux objectifs est introduit en base de données
-* (Les nouveaux objectifs s'ajoutent à la liste par défaut des utilisateurs) (pour plus tard)
-* (Les nouveaux objectifs sont ajoutables aux profils des utilisateurs) (pour plus tard)
+* Un utilisateur peut rajouter des objectifs à son profil en cliquant sur le "+" visible sur chaque objectifs qui ne font pas encore parti de sa liste des objectifs personnels
+* Une fois de nouveaux objectifs sélectionnés, ils sont enregistrés sur le profil de l'utilisateur.
+* L'utilisateur peut consulter sa liste d'objectifs personnels en allant sur son profil : une liste de tout ses objectifs sélectionnés est disponible. 
 
 ## Validations fonctionnelles spécifiques à la US
 
+* La liste d'objectifs prédéfinis est présent sur la base de données.
 * Une interface est disponible pour que l'utilisateur puisse ajouter l'objectif à ses objectifs personnels
 * Les objectifs ainsi ajoutés sont visibles sur son profil.
 * Lorsqu'un objectif est déjà dans la liste des objectifs de l'utilisateur il ne peut plus le rajouter une seconde fois.
@@ -62,7 +58,8 @@ Emplacement du bouton d'ajout d'objectif
 
 #### Description détaillée : 
 
-Dans le menu des objectifs, nous trouvons la possibilités d'ajouter un objectif à sa liste d'objectif en appuyant par exemple sur un bouton correspondant. Une fois appuyé l'objectif ne pourra plus être rajouter une deuxième fois à la liste des objectifs de l'utilisateur. Sur sa page personnel l'utilisateur sera affiché les différents objectifs précédemment sélectionnés. 
+Dans le menu des objectifs, nous trouvons la possibilités d'ajouter un objectif à sa liste d'objectif en appuyant sur un bouton "+" correspondant. Une fois appuyé l'objectif ne pourra plus être rajouter une deuxième fois à la liste des objectifs de l'utilisateur. 
+Sur la page personnel de l'utilisateur une liste de tout ses objectifs personnels est affichée. 
 
 
 ## Librairies
@@ -78,3 +75,4 @@ Dans le menu des objectifs, nous trouvons la possibilités d'ajouter un objectif
 Lors de l'appuie du bouton :
 2) Vérification si l'objectif n'a pas déjà été mis dans la liste des objectifs de l'utilisateur
 3) Ajout de l'objectif dans la liste des objectifs de l'utilisateur
+4) Création d'une page profil qui affiche la liste des objectifs personnels de l'utilisateur
