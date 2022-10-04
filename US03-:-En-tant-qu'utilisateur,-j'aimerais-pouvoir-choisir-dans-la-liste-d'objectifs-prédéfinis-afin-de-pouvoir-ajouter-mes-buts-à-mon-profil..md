@@ -3,6 +3,7 @@ US03 : En tant qu'utilisateur, j'aimerais pouvoir choisir dans la liste d'object
 # Description, intérêt et objectif
 
 L'utilisateur a accès dans l'onglet objectifs à la liste des objectifs présents dans la base de données. Sur cette page la liste des objectifs est affichée. Sur chaque objectifs un bouton "+" est présent dans le coin supérieur gauche de cet objectifs. Si l'utilisateur appui sur ce bouton l'objectif est ajouté à sa liste d'objectifs personnels. Si un objectif se retrouve déjà dans la liste des objectifs personnels de l'utilisateur alors le bouton "+" n'est plus affiché (car l'objectif a déjà été rajouté dans la liste des objectifs personnels).
+
 La liste des objectifs personnels d'un utilisateur se retrouve dans son profil, un onglet profil est disponible sur la bar des menus. En cliquant dessus l'utilisateur retrouvera sur son écran la liste de tout ses objectifs personnels.
 
 # Valeur pour le client
