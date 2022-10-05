@@ -1,18 +1,22 @@
 # Description, intérêt et objectif
 
-Ceci servira aux utilisateurs de rendre privé ses objectifs afin que tous les utilisateurs de la plateforme ne puissent pas voir quels sont ces derniers. Il est important que tous le monde se sent à l'aise avec les buts qu'il se fixe, et le moyen pour y arriver est de laisser la possibilité ou non à l'utilisateur de les montrer. Ainsi, aucune limite n'est définit quand aux objectifs que nous nous fixons, et nous pouvons donc essayer des objectifs qui nous semble impossible sans se sentir jugé. 
+Dans le menu, sur la page des objectifs, un utilisateur connecté aura accès à un bouton "Créer sun objectif" qui lui permet en appuyant dessus de créer son objectif personnalisé.
+
+Un utilisateur connecté pourra y indiquer le nom de son objectif, la description, choisir entre 3 durée ponctuelle : 'mensuel' 'journalier' 'hebdomadaire', choisir si son objectif est privé ou publique (privé = il n'y a que lui qui peut voir cet objectif, publique = tout le monde peut le voir), et rajouter une image qui représentera l'icone de l'objectifs. 
+
+Une fois un objectif crée celui-ci se rajoute a la liste des objectifs personnels (dans son profil) de l'utilisateur et, si celui-ci est publique, à la liste des objectifs disponible pour tous. Un bouton de validation est cliquable pour valider la création de l'objectif avec les données encodées.
 
 # Valeur pour le client
 
-Cette US est assez importante car elle ajoute la possibilité de créer ses propres objectifs, ce qui en fait une fonctionnalité indispensable pour le client
+Cette US est assez importante car elle ajoute la possibilité de créer ses propres objectifs, ce qui en fait une fonctionnalité indispensable pour le client.
 
 # Critères d'acceptation
 
-* La liste des objectifs définit par le client est présent sur son profil
-* L'utilisateur disposent de la possibilité, en se rendant sur son profil, de rendre visible ou non ses objectifs
-* Si un objectif est sélectionné en non-visible, seul l'utilisateur peut voir cet objectif
-* Si l'utilisateur se rend dans l'onglet "Objectifs", il peut voir le bouton "Créer un objectif personnel"
-* Si l'utilisateur clique sur ce bouton, il est dirigé vers une page où il peut créer son propre objectif
+* Si un utilisateur est connecté, un bouton "créer un objectif" existe et est fonctionnel sur la page des objectifs.
+* Si l'utilisateur connecté clique sur ce bouton, il est dirigé vers une page où il peut créer son propre objectif
+* Un formulaire adéquat permet à l'utilisateur de créer son objectif : titre, temps, accès, icone, description. 
+* Lorsque l'utilisateur connecté envoie le formulaire, l'objectif est créé.
+* L'objectif ainsi créé est disponible dans la liste des objectifs pour tout utilisateur si celui-ci est connecté,
 
 ## Validations fonctionnelles spécifiques à la US
 
