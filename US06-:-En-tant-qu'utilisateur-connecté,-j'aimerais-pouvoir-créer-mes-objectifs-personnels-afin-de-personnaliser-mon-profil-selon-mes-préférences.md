@@ -15,10 +15,15 @@ Cette US est assez importante car elle ajoute la possibilité de créer ses prop
 * Si un utilisateur est connecté, un bouton "créer un objectif" existe et est fonctionnel sur la page des objectifs.
 * Si l'utilisateur connecté clique sur ce bouton, il est dirigé vers une page où il peut créer son propre objectif
 * Un formulaire adéquat permet à l'utilisateur de créer son objectif : titre, temps, accès, icone, description. 
-* Lorsque l'utilisateur connecté envoie le formulaire, l'objectif est créé.
-* L'objectif ainsi créé est disponible dans la liste des objectifs pour tout utilisateur si celui-ci est connecté,
+* Lorsque l'utilisateur connecté envoie le formulaire en appuyant sur le bouton "créer", l'objectif est créé.
+* L'objectif ainsi créé est disponible dans la liste des objectifs pour tout utilisateur si cet objectif a été mis en 'public'.
+* Si l'objectif créé a été mis en privé, il ne seras visible que par l'utilisateur dans sa liste des objectifs personnels.
+* Après avoir envoyer le formulaire en cliquant sur le bouton "créer" s'il n'y a pas d'erreur l'utilisateur est renvoyé à la page des objectifs.
 
 ## Validations fonctionnelles spécifiques à la US
+
+* Lors de la création d'un objectif celui-ci est visible dans la liste des objectifs si il est "public".
+* Lors de la création d'un objectif le champ titre doit être défini sinon un message d'erreur adéquat s'affiche. 
 
 ## Validations génériques
 
@@ -38,12 +43,10 @@ Cette US est assez importante car elle ajoute la possibilité de créer ses prop
 * Base de données fonctionnel.
 * Liste des objectifs présent par utilisateur sur le backend
 * Ecrire et lecture sur la base de données
+* Page des objectifs fonctionnelle
 
 ## Utilisation de l'API
 
-#### Description détaillée : 
-
-Quand l'utilisateur accède à son profil, ce dernier peut voir tous les objectifs auxquels ce dernier s'est inscrit. A côté de chaque objectif, un logo d'oeil est disponible afin de permettre à l'utilisateur de le rendre visible ou non par les autres utilisateurs. Une fois l'oeil coché, une variable change en base de données afin de ne pas afficher cet objectif sur l'application et par conséquent de le rendre privé pour les autres.
 
 ## Librairies
 
@@ -51,7 +54,10 @@ Quand l'utilisateur accède à son profil, ce dernier peut voir tous les objecti
 
 * Modification d'un champs dans la base de données
 
+
 # Découpage en tâches
 
-1) Lors de l'attribution d'objectifs pour des utilisateurs, ajouter un champs visible lors de la consultation de ce dernier sur notre profil.
-2) Lors du cochage de l'oeil, une valeur est changée en base de données rendant la visibilité sur cet objectif impossible.
+1) créer un bouton "créer un objectif"
+2) créer une page/formulaire pour créer un objectif
+3) créer un bouton "créer" qui traite les données du formulaire et renvoie les résultats correspondants
+4) Après la création de l'objectif, faire revenir l'utilisateur à la page des objectifs
