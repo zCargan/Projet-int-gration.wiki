@@ -30,6 +30,15 @@ Titre de l'article : [REACTJS VS ANGULAR VS VUEJS : QUE CHOISIR EN 2022 ?](https
 
 Date de consultation : 6 octobre 2022
 
+### source 4 : Avantages et inconvénients d'Angular
+
+[URL](https://fr.quish.tv/advantages-disadvantages-angular) de l'article
+
+Auteur : ?
+
+Titre de l'article : Avantages et inconvénients d'Angular
+
+Date de consultation : 6 octobre 2022
 
 # Backend : 
 
