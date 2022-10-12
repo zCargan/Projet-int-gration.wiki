@@ -59,14 +59,14 @@ Emplacement du bouton d'ajout d'objectif
 #### Description détaillée : 
 
 Dans le menu des objectifs, nous trouvons la possibilités d'ajouter un objectif à sa liste d'objectif en appuyant sur un bouton "+" correspondant. Une fois appuyé l'objectif ne pourra plus être rajouter une deuxième fois à la liste des objectifs de l'utilisateur. 
-Sur la page personnel de l'utilisateur une liste de tout ses objectifs personnels est affichée. 
 
 
 ## Librairies
 
 ## Impact sur la DB
 
-(* Lecture des objectifs sur la base de données) (plus tard, pour l'instant les objectifs sont affichés et la lecture sur si oui ou non il a déjà été mis dans la liste personnel de l'utilisateur sera fait plus tard)
+* Lecture des objectifs sur la base de données
+* Écriture sur le profil (hardcodé) de l'utilisateur 
 
 
 # Découpage en tâches
@@ -75,4 +75,3 @@ Sur la page personnel de l'utilisateur une liste de tout ses objectifs personnel
 Lors de l'appuie du bouton :
 2) Vérification si l'objectif n'a pas déjà été mis dans la liste des objectifs de l'utilisateur
 3) Ajout de l'objectif dans la liste des objectifs de l'utilisateur
-4) Création d'une page profil qui affiche la liste des objectifs personnels de l'utilisateur
