@@ -28,7 +28,7 @@ Les utilisateurs pourront modifier l'accès à leur objectifs personnels.
 # Apparence / Layout
 
 ## Emplacement
-
+Quand on clique sur le profil, l'utilisateur aura un bouton lui permettant de rendre public/privé ces objectifs.
 ## Maquettes
 
 # Dépendances techniques
