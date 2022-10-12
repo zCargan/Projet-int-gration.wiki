@@ -14,14 +14,13 @@ Les clients pourront ajouter les objectifs qui les intéressent à leurs profils
 
 * Un utilisateur peut rajouter des objectifs à son profil en cliquant sur le "+" visible sur chaque objectifs qui ne font pas encore parti de sa liste des objectifs personnels
 * Une fois de nouveaux objectifs sélectionnés, ils sont enregistrés sur le profil de l'utilisateur.
-* L'utilisateur peut consulter sa liste d'objectifs personnels en allant sur son profil : une liste de tout ses objectifs sélectionnés est disponible. 
 
 ## Validations fonctionnelles spécifiques à la US
 
 * La liste d'objectifs prédéfinis est présent sur la base de données.
 * Une interface est disponible pour que l'utilisateur puisse ajouter l'objectif à ses objectifs personnels
 * Les objectifs ainsi ajoutés sont visibles sur son profil.
-* Lorsqu'un objectif est déjà dans la liste des objectifs de l'utilisateur il ne peut plus le rajouter une seconde fois.
+* Lorsqu'un objectif est déjà dans la liste des objectifs de l'utilisateur, il ne peut plus le rajouter une seconde fois.
 
 ## Validations génériques
 
