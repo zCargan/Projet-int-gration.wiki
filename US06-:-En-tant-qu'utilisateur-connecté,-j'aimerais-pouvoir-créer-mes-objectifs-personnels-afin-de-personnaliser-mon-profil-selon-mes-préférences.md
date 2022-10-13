@@ -29,8 +29,6 @@ Cette US est assez importante car elle ajoute la possibilité de créer ses prop
 
 # Apparence / Layout
 
-## Emplacement
-
 ## Maquettes
 
 ![image](https://user-images.githubusercontent.com/71380249/192485075-bc0bc429-bd0a-4139-b0da-c55a2266f1dd.png)
@@ -46,7 +44,8 @@ Cette US est assez importante car elle ajoute la possibilité de créer ses prop
 * Page des objectifs fonctionnelle
 
 ## Utilisation de l'API
-
+- /user pour verifier si l'utilisateur est connecté 
+- /objectif pour envoyer les infos vers la DB
 
 ## Librairies
 
