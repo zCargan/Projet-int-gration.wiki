@@ -1,3 +1,13 @@
+# Infos générales 
+
+Responsable de la US : Firmin Moyen
+
+Nombre d'heures estimées : 8H
+
+Nombre d'heures réel : 
+
+Difficulté : 5/10
+
 # Description, intérêt et objectif
 
 Dans le menu, sur la page des objectifs, un utilisateur connecté aura accès à un bouton "Créer sun objectif" qui lui permet en appuyant dessus de créer son objectif personnalisé.
@@ -24,8 +34,6 @@ Cette US est assez importante car elle ajoute la possibilité de créer ses prop
 
 * Lors de la création d'un objectif celui-ci est visible dans la liste des objectifs si il est "public".
 * Lors de la création d'un objectif le champ titre doit être défini sinon un message d'erreur adéquat s'affiche. 
-
-## Validations génériques
 
 # Apparence / Layout
 
