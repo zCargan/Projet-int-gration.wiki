@@ -42,7 +42,7 @@ Quand on clique sur le profil, l'utilisateur aura un bouton lui permettant de re
 * Mise en place de session d'utilisateur
 
 ## Utilisation de l'API
-
+Renvoyé la réponse de l'utilisateur à la DB (case coché ou non).
 
 ## Librairies
 
@@ -54,3 +54,4 @@ Lecture et écriture du champ accès d'objectifs
 
 1) créer un bouton qui se modifie en fonction de l'état de l'objectif
 2) Lorsqu'on appui sur celui-ci cela modifie l'état de l'objectif
+3) L'ajouter dans la section profil de l'utilisateur.
