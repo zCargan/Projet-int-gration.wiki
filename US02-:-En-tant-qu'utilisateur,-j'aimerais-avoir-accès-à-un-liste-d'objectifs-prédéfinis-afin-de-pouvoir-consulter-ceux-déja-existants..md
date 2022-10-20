@@ -6,7 +6,7 @@ Utilisateurs cibles : Futurs utilisateurs voulant créer un compte afin de comme
 
 Cette user story permettra aux nouveaux utilisateurs ou personnes recherchant de nouveaux objectifs. L'intérêt de cette dernière est de pousser les utilisateurs moins motivés ou à cours d'idées de trouver de nouveaux objectifs afin de forcer le dépassement de soi. Ainsi les utilisateurs reprendront confiance en eux grâce à cette application forçant la progression et l'entraide.
 
-#Estimation de la User Story : 
+# Estimation de la User Story : 
 
 N'ayant jamais fait de Réact, nous devrons apprendre ce langage pour implémentée cette UserStory. Nous estimons cette UserStory à 4h (2h d'apprentissage et 2h d'implémentation). 
 
