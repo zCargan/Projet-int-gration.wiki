@@ -2,31 +2,35 @@ US03 : En tant qu'utilisateur, j'aimerais pouvoir choisir dans la liste d'object
 
 # Description, intérêt et objectif
 
-L'utilisateur a accès dans l'onglet objectifs à la liste des objectifs présents dans la base de données. Sur cette page la liste des objectifs est affichée. Sur chaque objectifs un bouton "+" est présent dans le coin supérieur gauche de cet objectifs. Si l'utilisateur appui sur ce bouton l'objectif est ajouté à sa liste d'objectifs personnels. Si un objectif se retrouve déjà dans la liste des objectifs personnels de l'utilisateur alors le bouton "+" n'est plus affiché (car l'objectif a déjà été rajouté dans la liste des objectifs personnels).
+L'utilisateur a accès dans l'onglet objectifs à la liste de ceux-ci présents dans la base de données. Sur cette page la liste des objectifs est affichée. Sur chacun d'eux un bouton "+" est présent dans le coin inférieur droit. Si l'utilisateur appuie sur ce bouton, l'objectif est ajouté à sa liste personnelle. Si un objectif se retrouve déjà dans sa liste personnelle, alors une erreur lui est renvoyée quand il appuie sur le bouton "+" de cet objectif
 
-La liste des objectifs personnels d'un utilisateur se retrouve dans son profil, un onglet profil est disponible sur la bar des menus. En cliquant dessus l'utilisateur retrouvera sur son écran la liste de tout ses objectifs personnels.
+# Valeurs
 
-# Valeur pour le client
+## Valeur pour le client
 
 Les clients pourront ajouter les objectifs qui les intéressent à leurs profils.   
 
+## Valeur de la US
+
+Cette US est très importante car, c'est l'essence même de notre application.
+
 # Critères d'acceptation
 
-* Un utilisateur peut rajouter des objectifs à son profil en cliquant sur le "+" visible sur chaque objectifs qui ne font pas encore parti de sa liste des objectifs personnels
+* Un utilisateur peut rajouter des objectifs à son profil en cliquant sur le "+" visible sur chaque objectifs
+* Si l'utilisateur essaie d'ajouter un objectif déjà présent dans sa liste personnelle, une erreur lui est renvoyée.
 * Une fois de nouveaux objectifs sélectionnés, ils sont enregistrés sur le profil de l'utilisateur.
 
 ## Validations fonctionnelles spécifiques à la US
 
 * La liste d'objectifs prédéfinis est présent sur la base de données.
 * Une interface est disponible pour que l'utilisateur puisse ajouter l'objectif à ses objectifs personnels
-* Les objectifs ainsi ajoutés sont visibles sur son profil.
 * Lorsqu'un objectif est déjà dans la liste des objectifs de l'utilisateur, il ne peut plus le rajouter une seconde fois.
 
 ## Validations génériques
 
 * Le taux de couverture de test de la US est supérieur à 80%
-* Les autres membres du groupe ont validé l'US
-* Le client a pris connaissance du résultat final et l'a validée
+* Au moins 2 membres du groupe ont validé l'US
+* Le client a pris connaissance du résultat final et l'a validé
 
 # Apparence / Layout
 
@@ -52,7 +56,6 @@ Emplacement du bouton d'ajout d'objectif
 * serveur backend fonctionnel.
 * Base de données fonctionnel.
 * Liste des objectifs présent sur le backend
-* (écrire et)(plus tard) lecture sur la base de données
 
 ## Utilisation de l'API
 
@@ -66,7 +69,7 @@ Dans le menu des objectifs, nous trouvons la possibilités d'ajouter un objectif
 ## Impact sur la DB
 
 * Lecture des objectifs sur la base de données
-* Écriture sur le profil (hardcodé) de l'utilisateur 
+* Écriture sur le profil de l'utilisateur 
 
 
 # Découpage en tâches
