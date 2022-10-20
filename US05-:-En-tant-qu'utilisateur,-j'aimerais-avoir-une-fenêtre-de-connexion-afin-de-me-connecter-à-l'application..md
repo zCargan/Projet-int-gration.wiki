@@ -17,9 +17,13 @@ L'objectif est de pouvoir soit se connecter soit se créer un compte afin d'avoi
 
 # Valeur pour le client
 
-Avoir accès à l'application afin de pouvoir se lancer ses objectifs, et pouvoir définir ses buts journaliers/Hebdomadaires/mensuels
-
+5/10 : Cette US est nécessaire pour une application finie, cependant l'application peut fonctionner sans dans un premier temps.
 # Critères d'acceptation
+
+# Complexité de la US
+
+7/10 : la US n'est pas très compliquée tant qu'on n'implémente pas les cookies. Ces derniers rendent la US plus compliquées.
+Cette US devrait prendre 5 heures à être implémentée.
 
 * Formulaire fonctionnel
 * L'utilisateur doit pouvoir remplir le formulaire et le soumettre.
@@ -34,9 +38,11 @@ Avoir accès à l'application afin de pouvoir se lancer ses objectifs, et pouvoi
 
 # Apparence / Layout
 
-## Emplacement
-
 ## Maquettes
+
+![image](https://user-images.githubusercontent.com/75644069/196889819-467dcec0-bd29-43e9-b819-475f2a0aa9c4.png)
+
+![image](https://user-images.githubusercontent.com/75644069/196889714-8e1b1588-beca-4b3d-be89-f7fff973cfb2.png)
 
 # Dépendances techniques
 
