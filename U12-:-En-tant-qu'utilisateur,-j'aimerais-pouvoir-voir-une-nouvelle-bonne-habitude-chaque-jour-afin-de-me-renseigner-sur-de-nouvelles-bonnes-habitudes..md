@@ -34,7 +34,7 @@ Le site offrira chaque jour une raison d'y aller pour les utilisateurs. Effectiv
 
 ## Maquettes
 
-
+Libre, tant qu'elle respecte la description de l'us
 
 # Dépendances techniques
 
