@@ -2,7 +2,13 @@ US02 : En tant qu'utilisateur, j'aimerais avoir accès à un liste d'objectifs p
 
 # Description, intérêt et objectif
 
+Utilisateurs cibles : Futurs utilisateurs voulant créer un compte afin de commencer à utiliser l'application.
+
 Cette user story permettra aux nouveaux utilisateurs ou personnes recherchant de nouveaux objectifs. L'intérêt de cette dernière est de pousser les utilisateurs moins motivés ou à cours d'idées de trouver de nouveaux objectifs afin de forcer le dépassement de soi. Ainsi les utilisateurs reprendront confiance en eux grâce à cette application forçant la progression et l'entraide.
+
+#Estimation de la User Story : 
+
+N'ayant jamais fait de Réact, nous devrons apprendre ce langage pour implémentée cette UserStory. Nous estimons cette UserStory à 4h (2h d'apprentissage et 2h d'implémentation). 
 
 # Valeur pour le client
 
@@ -49,8 +55,28 @@ En étant présent sur son profil, l'utilisateur peut voir tous les objectifs di
 
 * Lecture sur la DB pour afficher les objectifs
 
+## Erreurs possibles : 
+
+Les erreurs possibles peut être lié à : 
+
+- Un mauvais schéma de données en backend l'empêchant de pouvoir aller récupérer les informations sur la BD.
+
+- mauvais accès CORS
+
+- mauvaise API
+
 # Découpage en tâches
 
 1) Créer la liste des objectifs sur la base de données
 2) Récupération des objectifs depuis la base de données
 3) Affichage des objectifs dans la page frontend prévue à cet effet
+
+# Découpage en tâches techniques : 
+
+- Créer la base de données 
+
+- Lier le backend à la base de données
+
+- Créer une API permettant au backend d'afficher les données voulues du backend en JSON
+
+- Développer le Frontend en récupérant le JSON renvoyer de l'API et l'intégrer dans la page frontend prévue à cet effet.
