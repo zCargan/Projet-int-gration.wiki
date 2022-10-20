@@ -7,9 +7,11 @@ Cet U.S a comme but de pouvoir modifier cet état. De ce fait un utilisateur con
 
 Dans sa page d'objectifs personnel sur chacun de ses objectifs créés un bouton "oeil" est mis en place afin de permettre de modifier l'état d'accessibilité de cet objectifs. En appuyant dessus l'utilisateur connecté peut passer l'objectif d'un état à l'autre. Le bouton se modifiera en circonstance, un oeil ouvert pour publique et un oeil fermé pour privé.
 
+Features pour l'utilisateur connectés.
 # Valeur pour le client
 
 Les utilisateurs pourront modifier l'accès à leur objectifs personnels.
+Valeur de la US pour l'utilisateur 3/5
 
 # Critères d'acceptation
 
@@ -41,6 +43,10 @@ Quand on clique sur le profil, l'utilisateur aura un bouton lui permettant de re
 * Page des objectifs personnels fonctionnel
 * Mise en place de session d'utilisateur
 
+## Complexité 
+
+2/5
+
 ## Utilisation de l'API
 Renvoyé la réponse de l'utilisateur à la DB (case coché ou non).
 
@@ -55,3 +61,8 @@ Lecture et écriture du champ accès d'objectifs
 1) créer un bouton qui se modifie en fonction de l'état de l'objectif
 2) Lorsqu'on appui sur celui-ci cela modifie l'état de l'objectif
 3) L'ajouter dans la section profil de l'utilisateur.
+
+## Test
+
+Tester si le bouton renvois bien un true et un false si il est coché ou non.
+Tester si la réponse est bien encodé dans la DB pour l'utilisateur.
