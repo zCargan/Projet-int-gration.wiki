@@ -2,7 +2,7 @@ US05 : En tant qu'utilisateur, j'aimerais avoir une fenêtre de connexion afin d
 
 # Description, intérêt et objectif
 
-Grâce à cette User Story, l'utilisateur aura la possibilité de se connecter via la fenêtre de connexion. L'intérêt pour l'utilisateur est d'avoir de manière simplifier accès à la création de compte.
+Grâce à cette User Story, l'utilisateur aura la possibilité de se connecter via la fenêtre de connexion. L'intérêt pour l'utilisateur est d'avoir de manière simplifier accès à la connexion.
 
 En haut de la page à droite, nous retrouvons un logo d'utilisateur sur lequel nous pouvons soit nous connecter, soit se créer un compte. En cliquant sur "se connecter", nous arrivons sur un formulaire sur lequel nous devons remplir tous les champs requis afin de se connecter.
 
