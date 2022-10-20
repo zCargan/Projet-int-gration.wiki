@@ -22,16 +22,11 @@ Avoir accès à l'application afin de pouvoir se lancer ses objectifs, et pouvoi
 # Critères d'acceptation
 
 * Formulaire fonctionnel
-* Vérification des champs introduits dans le formulaire
-* L'email soumis ne doit pas déjà être encodé en base de données afin de permettre la création de compte
-* Le mot de passe du compte doit être suffisamment complexe 
-* (email de confirmation envoyé à l'adresse email renseignée)
-* L'utilisateur est au courant des champs obligatoires pour la création de leur compte
-* Tous les champs obligatoires doivent être remplis afin de confirmer la création du compte
-* Vérification des mots de passe (ils doivent tous les deux être semblables) 
 * L'utilisateur doit pouvoir remplir le formulaire et le soumettre.
-* Le formulaire soumit parvient à la base de données.
-* Tous les champs sont enregistrés dans les bonnes tables de la base de données
+* Vérification des champs introduits dans le formulaire
+* Vérification des mots de passe (ils doivent tous les deux être semblables) 
+* Vérification des emails (ils doivent tous les deux être semblables) 
+* (email de confirmation envoyé à l'adresse email renseignée)
 
 ## Validations fonctionnelles spécifiques à la US
 
