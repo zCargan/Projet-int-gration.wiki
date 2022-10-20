@@ -8,6 +8,8 @@ Nombre d'heures réel :
 
 Difficulté : 5/10
 
+Importance : 8/10
+
 # Description, intérêt et objectif
 
 Dans le menu, sur la page des objectifs, un utilisateur connecté aura accès à un bouton "Créer sun objectif" qui lui permet en appuyant dessus de créer son objectif personnalisé.
@@ -29,7 +31,8 @@ Cette US est assez importante car elle ajoute la possibilité de créer ses prop
 * L'objectif ainsi créé est disponible dans la liste des objectifs pour tout utilisateur si cet objectif a été mis en 'public'.
 * Si l'objectif créé a été mis en privé, il ne seras visible que par l'utilisateur dans sa liste des objectifs personnels.
 * Après avoir envoyer le formulaire en cliquant sur le bouton "créer" s'il n'y a pas d'erreur l'utilisateur est renvoyé à la page des objectifs.
-
+* tous les champs doivent obligatoirement etre remplis
+* si l'utilisateur clique sur "valider" sans avoir tout remplis, il recevera un message d'erreur.
 ## Validations fonctionnelles spécifiques à la US
 
 * Lors de la création d'un objectif celui-ci est visible dans la liste des objectifs si il est "public".
