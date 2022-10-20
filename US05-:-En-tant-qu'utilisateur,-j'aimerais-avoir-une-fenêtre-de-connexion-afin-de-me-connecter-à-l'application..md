@@ -18,12 +18,13 @@ L'objectif est de pouvoir soit se connecter soit se créer un compte afin d'avoi
 # Valeur pour le client
 
 5/10 : Cette US est nécessaire pour une application finie, cependant l'application peut fonctionner sans dans un premier temps.
-# Critères d'acceptation
 
 # Complexité de la US
 
 7/10 : la US n'est pas très compliquée tant qu'on n'implémente pas les cookies. Ces derniers rendent la US plus compliquées.
 Cette US devrait prendre 5 heures à être implémentée.
+
+# Critères d'acceptation
 
 * Formulaire fonctionnel
 * L'utilisateur doit pouvoir remplir le formulaire et le soumettre.
