@@ -1,1 +1,0 @@
-US14: En tant qu'utilisateur j'aimerai pouvoir accès au profil d'autre utilisateur
