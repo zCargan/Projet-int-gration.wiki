@@ -22,6 +22,8 @@ En cours
 
 ### Lien vers le gestionnaire de sources
 
+[Bibliographie](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie)
+
 ### Lien vers le gestionnaire de tâches
 [Trello](https://trello.com/b/XPw4bPYA/projet-dintégration)
 
