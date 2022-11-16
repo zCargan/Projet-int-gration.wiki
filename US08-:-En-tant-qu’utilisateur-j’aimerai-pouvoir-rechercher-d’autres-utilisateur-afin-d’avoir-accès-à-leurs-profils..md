@@ -20,15 +20,6 @@ Cette US est importante car elle donne la possibilité aux utilisateurs de voir 
 * Les bons utilisateurs s’affichent quand on tape leurs noms
 * Si aucun utilisateur n’est inscrit sous ce nom, il sera noté « Aucun utilisateur présent sous ce nom »
 
-
-## Validations génériques
-
-# Apparence / Layout
-
-## Emplacement
-
-## Maquettes
-
 # Dépendances techniques
 
 ## Prérequis
