@@ -52,13 +52,23 @@ Un onglet profil se trouve dans la barre de navigation.
 
 ## Utilisation de l'API
 
-*
+* Post: http://localhost:3001/user/objectif : Retirer un objectif d'un compte
+* Get: http://localhost:3001/user : Récupérer les information d'un user
+* Get: http://localhost:3001/deletecookie : Déconnexion
+* Post: http://localhost:3001/updateUser : Changer les informations d'un compte( Username et email ) 
 
 ## Librairies
-
-
 ## Impact sur la DB
 
+* Lecture sur la DB User
+* Écriture sur la DB User
 
 # Découpage en tâches
+
+* Afficher les Objectifs
+* Afficher les informations personnelles du user
+* Ouvrir un popup lorsqu'on appuie sur un bouton
+* Affichage de champs textes et d'un bouton pour valider la modification des informations
+* Affichage d'un bouton pour supprimer un objectif
+* Création des routes backend/Api pour supprimer un objectif et modifier les informations de son profil
 
