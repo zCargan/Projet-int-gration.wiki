@@ -17,8 +17,15 @@ Cette US est importante car elle donne la possibilité aux utilisateurs de voir 
 ## Validations fonctionnelles spécifiques à la US
 
 * La barre de recherche est présente sur la page d’accueil 
+* La liste des utilisateurs est présente dans la DB
 * Les bons utilisateurs s’affichent quand on tape leurs noms
-* Si aucun utilisateur n’est inscrit sous ce nom, il sera noté « Aucun utilisateur présent sous ce nom »
+* Si aucun utilisateur n’est inscrit sous ce nom, il ne sera rien affiché.
+
+## Validations génériques
+
+* Le taux de couverture
+* Au moins 2 membres du groupe ont validé l'US
+* Le client a pris connaissance du résultat final et l'a validé 
 
 # Dépendances techniques
 
@@ -31,13 +38,13 @@ Cette US est importante car elle donne la possibilité aux utilisateurs de voir 
 
 ## Utilisation de l'API
 
-* /user pour faire des recherches d’user
+* Get :  http://localhost:3001/user : pour faire des recherches d’user
 
 ## Librairies
 
 ## Impact sur la DB
 
-* Pas d’impact sur la DB
+* Lecture des users sur la base de donnée
 
 # Découpage en tâches
 1.	Créer une barre de recherche 
