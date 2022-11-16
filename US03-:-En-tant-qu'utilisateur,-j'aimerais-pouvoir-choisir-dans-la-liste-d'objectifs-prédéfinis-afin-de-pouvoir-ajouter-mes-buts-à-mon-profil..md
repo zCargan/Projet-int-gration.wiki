@@ -59,6 +59,10 @@ Emplacement du bouton d'ajout d'objectif
 
 ## Utilisation de l'API
 
+* Post: http://localhost:3001/user/objectif : Ajout d'un objectif sur un compte
+* Get: http://localhost:3001/objectif : Récupère tous les objectifs de la base de données
+* Get: http://localhost:3001/user : Récupère les informations de l'utilisateur de la base de données
+
 #### Description détaillée : 
 
 Dans le menu des objectifs, nous trouvons la possibilités d'ajouter un objectif à sa liste d'objectif en appuyant sur un bouton "+" correspondant. Une fois appuyé l'objectif ne pourra plus être rajouter une deuxième fois à la liste des objectifs de l'utilisateur. 
