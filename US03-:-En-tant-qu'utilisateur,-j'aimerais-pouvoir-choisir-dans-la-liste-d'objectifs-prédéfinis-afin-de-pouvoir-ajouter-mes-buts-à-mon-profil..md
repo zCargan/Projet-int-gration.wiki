@@ -8,11 +8,11 @@ L'utilisateur a accès dans l'onglet objectifs à la liste de ceux-ci présents 
 
 ## Valeur pour le client
 
-Les clients pourront ajouter les objectifs qui les intéressent à leurs profils.   
+Les utilisateurs pourront ajouter les objectifs prédéfinis qui les intéressent à leur profil.   
 
 ## Valeur de la US
 
-Cette US est très importante car, c'est l'essence même de notre application.
+Cette US est très importante car c'est l'essence même de notre application.
 
 # Critères d'acceptation
 
@@ -25,6 +25,7 @@ Cette US est très importante car, c'est l'essence même de notre application.
 * La liste d'objectifs prédéfinis est présent sur la base de données.
 * Une interface est disponible pour que l'utilisateur puisse ajouter l'objectif à ses objectifs personnels
 * Lorsqu'un objectif est déjà dans la liste des objectifs de l'utilisateur, il ne peut plus le rajouter une seconde fois.
+* L'objectif ajouté est présent dans la base de données de l'utilisateur
 
 ## Validations génériques
 
