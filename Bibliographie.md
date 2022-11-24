@@ -65,3 +65,13 @@ Auteur : CNIL
 Titre de l'article : Mots de passe : une nouvelle recommandation pour maîtriser sa sécurité
 
 Date de consultation : 24 novembre 2022
+
+### source 2 : 
+
+[url](https://developer.mozilla.org/fr/docs/Web/HTTP/CORS)
+
+Auteur : https://developer.mozilla.org
+
+Titre de l'article : Cross-origin resource sharing (CORS)
+
+Date de consultation : 24 novembre 2022
