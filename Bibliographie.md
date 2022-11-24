@@ -53,3 +53,15 @@ Date de consultation : 6 octobre 2022
 # Backend : 
 
 # Database : 
+
+# Sécuritée : 
+
+### Source 1 : Complexité du mot de passe
+
+[url](https://www.cnil.fr/fr/mots-de-passe-une-nouvelle-recommandation-pour-maitriser-sa-securite) de l'article
+
+Auteur : CNIL
+
+Titre de l'article : Mots de passe : une nouvelle recommandation pour maîtriser sa sécurité
+
+Date de consultation : 24 novembre 2022
