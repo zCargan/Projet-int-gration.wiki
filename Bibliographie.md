@@ -75,3 +75,15 @@ Auteur : https://developer.mozilla.org
 Titre de l'article : Cross-origin resource sharing (CORS)
 
 Date de consultation : 24 novembre 2022
+
+# Testing : 
+
+### Source 1 : Jest : Expect
+
+[url](https://jestjs.io/fr/docs/expect)
+
+Auteur : ?
+
+Titre de l'article : Expect
+
+Date de consultation : 27 novembre 2022
