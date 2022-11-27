@@ -87,3 +87,23 @@ Auteur : ?
 Titre de l'article : Expect
 
 Date de consultation : 27 novembre 2022
+
+### Source 2 : Jest 
+
+[url](https://jestjs.io/)
+
+Auteur : ?
+
+Titre de l'article : Jest
+
+Date de consultation : 27 novembre 2022
+
+### Source 3 : supertest
+
+[url](https://www.npmjs.com/package/supertest)
+
+Auteur : ?
+
+Titre de l'article : supertest
+
+Date de consultation : 27 novembre 2022
