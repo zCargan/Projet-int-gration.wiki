@@ -16,13 +16,13 @@ NewMe
 
 NewMe est une application dans le but d'aider nos utilisateurs à prendre des nouvelles habitudes et/ou améliorer celles déjà en place. 
 
-Le projet se base sur un application en ligne visant à définir les objectifs personnels de chaque utilisateur afin de permettre le dépacement de chacun. Sur cette dernière, les utilisateurs pourront consulter les objectifs que les autres utilisateurs ont décidé de rendre public.
+Le projet se base sur un application en ligne visant à définir les objectifs personnels de chaque utilisateur afin de permettre le dépassement de chacun. Sur cette dernière, les utilisateurs pourront consulter les objectifs que les autres utilisateurs ont décidé de rendre public.
 
-Cette fonctionnalité permettera aux personnes les moins motivés/créatifs de sans cesse trouver de nouveaux objectifs à ajouter à leurs vies de tous les jours. 
+Cette fonctionnalité permettra aux personnes les moins motivées/créatives de trouver de nouveaux objectifs à ajouter à leur vie de tous les jours. 
 
-Une montre connecté poussera les utilisateurs à marcher, à sortir dehors afin de bouger plus. En effet, dans la société actuelle, beaucoup de monde ne prenne plus la peine de marcher, impactant par la même occasion gravement leur santé. Les capteurs sur cette montre seront des capteurs cardiaques, capteurs GPS ainsi qu'un capteur accéléromètre.
+Une montre connectée poussera les utilisateurs à marcher, à sortir dehors afin de bouger plus. En effet, dans la société actuelle, beaucoup de monde ne prend plus la peine de marcher, impactant par la même occasion gravement leur santé. Les capteurs sur cette montre seront un capteur de fréquence cardiaque, un GPS ainsi qu'un accéléromètre.
 
-Les données des capteurs seront analysées afin de pouvoir afficher les données relatives de ces derniers afin de constater l'évolution ou non de leur état de santé.
+Les données des capteurs seront analysées afin de pouvoir les afficher afin de constater l'évolution ou non de leur état de capacité physique.
 
 Le but de notre application est de permettre aux gens de se rencontrer à travers les objectifs en commun, de se dépasser et de devenir une meilleure version de nous même.
 
