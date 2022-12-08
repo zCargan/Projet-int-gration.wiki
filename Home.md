@@ -20,9 +20,9 @@ NewMe est une application dans le but d'aider nos utilisateurs à prendre des no
 
 En cours
 
-### Lien vers le gestionnaire de sources
+### Lien vers le gestionnaire de code sources
 
-[Bibliographie](https://github.com/zCargan/Projet-int-gration/wiki/Bibliographie)
+[Github](https://github.com/zCargan/Projet-int-gration)
 
 ### Lien vers le gestionnaire de tâches
 [Trello](https://trello.com/b/XPw4bPYA/projet-dintégration)
