@@ -1,0 +1,31 @@
+### Membres du groupe
+
+* Mathieu Leclercq
+* Logan Carlier
+* Louis Guiot
+* Firmin Moyen
+* Henri Heunen
+* Thomas Blervaque
+* Mickael Parfondry
+
+### Nom du projet
+
+NewMe
+
+### Idée du projet
+
+
+### Lien vers l'application
+
+En cours
+
+### Lien vers le gestionnaire de code sources
+
+[Github](https://github.com/zCargan/Projet-int-gration)
+
+### Lien vers le gestionnaire de tâches
+[Trello]([https://trello.com/b/XPw4bPYA/projet-dintégration](https://trello.com/b/XPw4bPYA/projet-dint%C3%A9gration))
+
+### Lien vers le gestionnaire de temps
+
+[Clockify](https://app.clockify.me/reports/summary?start=2022-09-19T00:00:00.000Z&end=2022-09-25T23:59:59.999Z&filterValuesData=%7B%22projects%22:%5B%226329a9a815e8e969ad4f34e6%22%5D%7D&filterOptions=%7B%22projects%22:%7B%22status%22:%22ACTIVE%22%7D%7D)
