@@ -35,7 +35,7 @@ En cours
 [Github](https://github.com/zCargan/Projet-int-gration)
 
 ### Lien vers le gestionnaire de tâches
-[Trello]([https://trello.com/b/XPw4bPYA/projet-dintégration](https://trello.com/b/XPw4bPYA/projet-dint%C3%A9gration))
+[Trello](https://trello.com/b/XPw4bPYA/projet-dintégration](https://trello.com/b/XPw4bPYA/projet-dint%C3%A9gration)
 
 ### Lien vers le gestionnaire de temps
 
