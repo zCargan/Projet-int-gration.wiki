@@ -4,7 +4,6 @@
    - [Membres du groupe](https://github.com/zCargan/Projet-int-gration/wiki#membres-du-groupe)
    - [Nom du projet](https://github.com/zCargan/Projet-int-gration/wiki#newme)
    - [Idée du projet](https://github.com/zCargan/Projet-int-gration/wiki#idée-du-projet--newme)
-   - [Lien résumé activité](https://github.com/zCargan/Projet-int-gration/wiki/NewMe#lien-vers-le-r%C3%A9sum%C3%A9-des-activit%C3%A9s)
    - [Lien application](https://github.com/zCargan/Projet-int-gration/wiki/NewMe#lien-vers-lapplication)
    - [Lien gestionnaire de sources](https://github.com/zCargan/Projet-int-gration/wiki#lien-vers-le-gestionnaire-de-sources)
    - [Lien gestionnaire de tâches](https://github.com/zCargan/Projet-int-gration/wiki#lien-vers-le-gestionnaire-de-tâches)
