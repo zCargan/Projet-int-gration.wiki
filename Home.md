@@ -19,14 +19,16 @@ Le but de notre application est de permettre aux gens de se rencontrer à traver
 
 ### Membres du groupe
 
-* Mathieu Leclercq
-* Logan Carlier
-* Louis Guiot
-* Firmin Moyen
-* Henri Heunen
-* Thomas Blervaque
-* Mickael Parfondry
-
+Nom | Pseudo Github | US décrite | US implémentée 
+--- | ------------- | ---------- | -------------- 
+Guiot Louis | burgersnake11 | 
+Carlier Logan | zCargan |  
+ |  | 
+Leclercq Mathieu | Ma-Leclercq | 
+Blervarque Thomas | Ma-Leclercq | 
+Moyen Firmin | Ma-Leclercq | 
+Parfondry Mickael | Ma-Leclercq | 
+Heunen Henry | Ma-Leclercq | 
 ### Lien vers l'application
 
 En cours
