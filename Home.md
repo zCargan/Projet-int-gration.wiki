@@ -3,6 +3,8 @@
 
 ![forminghabits2](https://user-images.githubusercontent.com/64102236/207686787-f3245823-d1a0-45f7-b570-73cc73249b09.jpg)
 
+----
+
 ### Idée du projet : NewMe
 
 NewMe est une application dans le but d'aider nos utilisateurs à prendre des nouvelles habitudes et/ou améliorer celles déjà en place. 
@@ -23,6 +25,8 @@ Les données des capteurs seront analysées afin de pouvoir les afficher afin de
 
 Le but de notre application est de permettre aux gens de se rencontrer à travers les objectifs en commun, de se dépasser et de devenir une meilleure version de nous même.
 
+----
+
 ### Membres du groupe
 
 Nom | Pseudo Github | US décrite | US implémentée 
@@ -37,12 +41,18 @@ Heunen Henry | |
 
 En cours
 
+----
+
 ### Lien vers le gestionnaire de code sources
 
 [Github](https://github.com/zCargan/Projet-int-gration)
 
+----
+
 ### Lien vers le gestionnaire de tâches
 [Trello](https://trello.com/b/XPw4bPYA/projet-dintégration)
+
+----
 
 ### Lien vers le gestionnaire de temps
 
