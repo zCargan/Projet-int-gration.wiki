@@ -26,8 +26,8 @@ Carlier Logan | zCargan | [US02](https://github.com/zCargan/Projet-int-gration/w
 Leclercq Mathieu | Ma-Leclercq | [US03](https://github.com/zCargan/Projet-int-gration/wiki/US03-:-En-tant-qu'utilisateur,-j'aimerais-pouvoir-choisir-dans-la-liste-d'objectifs-prédéfinis-afin-de-pouvoir-ajouter-mes-buts-à-mon-profil.)| [US03](https://github.com/zCargan/Projet-int-gration/wiki/US03-:-En-tant-qu'utilisateur,-j'aimerais-pouvoir-choisir-dans-la-liste-d'objectifs-prédéfinis-afin-de-pouvoir-ajouter-mes-buts-à-mon-profil.)
 Blervarque Thomas | ThomasBlervaque | | [US08](https://github.com/zCargan/Projet-int-gration/wiki/US08-:-En-tant-qu’utilisateur-j’aimerai-pouvoir-rechercher-d’autres-utilisateur-afin-d’avoir-accès-à-leurs-profils.)
 Moyen Firmin | FirminMoyen | 
-Parfondry Mickael | Ma-Leclercq | 
-Heunen Henry | Ma-Leclercq | 
+Parfondry Mickael |  | 
+Heunen Henry | | 
 
 En cours
 
