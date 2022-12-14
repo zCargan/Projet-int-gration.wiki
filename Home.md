@@ -21,15 +21,13 @@ Le but de notre application est de permettre aux gens de se rencontrer à traver
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Guiot Louis | burgersnake11 | 
-Carlier Logan | zCargan |  
- |  | 
-Leclercq Mathieu | Ma-Leclercq | 
+Guiot Louis | burgersnake11 | [US05](https://github.com/zCargan/Projet-int-gration/wiki/US05-:-En-tant-qu'utilisateur,-j'aimerais-avoir-une-fenêtre-de-connexion-afin-de-me-connecter-à-l'application.) | [US13](https://github.com/zCargan/Projet-int-gration/wiki/US13-:-En-tant-qu'utilisateur-connecté,-j'aimerais-pouvoir-modifier-les-informations-de-mon-compte-afin-de-changer-mes-informations-et-objectifs-personnels)
+Carlier Logan | zCargan | [US02](https://github.com/zCargan/Projet-int-gration/wiki/US02-:-En-tant-qu'utilisateur,-j'aimerais-avoir-accès-à-un-liste-d'objectifs-prédéfinis-afin-de-pouvoir-consulter-ceux-déja-existants.)| [US04](https://github.com/zCargan/Projet-int-gration/wiki/US04-:-En-tant-qu'utilisateur,-j'aimerais-pouvoir-me-créer-un-compte-afin-d'utiliser-l'application.)
+Leclercq Mathieu | Ma-Leclercq | [US03](https://github.com/zCargan/Projet-int-gration/wiki/US03-:-En-tant-qu'utilisateur,-j'aimerais-pouvoir-choisir-dans-la-liste-d'objectifs-prédéfinis-afin-de-pouvoir-ajouter-mes-buts-à-mon-profil.)| [US03](https://github.com/zCargan/Projet-int-gration/wiki/US03-:-En-tant-qu'utilisateur,-j'aimerais-pouvoir-choisir-dans-la-liste-d'objectifs-prédéfinis-afin-de-pouvoir-ajouter-mes-buts-à-mon-profil.)
 Blervarque Thomas | Ma-Leclercq | 
 Moyen Firmin | Ma-Leclercq | 
 Parfondry Mickael | Ma-Leclercq | 
 Heunen Henry | Ma-Leclercq | 
-### Lien vers l'application
 
 En cours
 
