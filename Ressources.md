@@ -76,6 +76,16 @@ Titre de l'article : Cross-origin resource sharing (CORS)
 
 Date de consultation : 24 novembre 2022
 
+### source 3 : 
+
+[url]()
+
+Auteur : 
+
+Titre de l'article : 
+
+Date de consultation : 14 décembre 2022
+
 # Testing : 
 
 ### Source 1 : Jest : Expect
