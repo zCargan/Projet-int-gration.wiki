@@ -3,21 +3,6 @@
 
 ![forminghabits2](https://user-images.githubusercontent.com/64102236/207686787-f3245823-d1a0-45f7-b570-73cc73249b09.jpg)
 
-
-### Membres du groupe
-
-* Mathieu Leclercq
-* Logan Carlier
-* Louis Guiot
-* Firmin Moyen
-* Henri Heunen
-* Thomas Blervaque
-* Mickael Parfondry
-
-### Nom du projet
-
-
-
 ### Idée du projet
 
 NewMe est une application dans le but d'aider nos utilisateurs à prendre des nouvelles habitudes et/ou améliorer celles déjà en place. 
@@ -31,6 +16,16 @@ Une montre connectée poussera les utilisateurs à marcher, à sortir dehors afi
 Les données des capteurs seront analysées afin de pouvoir les afficher afin de constater l'évolution ou non de leur état de capacité physique.
 
 Le but de notre application est de permettre aux gens de se rencontrer à travers les objectifs en commun, de se dépasser et de devenir une meilleure version de nous même.
+
+### Membres du groupe
+
+* Mathieu Leclercq
+* Logan Carlier
+* Louis Guiot
+* Firmin Moyen
+* Henri Heunen
+* Thomas Blervaque
+* Mickael Parfondry
 
 ### Lien vers l'application
 
