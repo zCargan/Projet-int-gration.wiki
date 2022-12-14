@@ -52,7 +52,7 @@
 13. [RSE](https://github.com/zCargan/Projet-int-gration/wiki/13.-RSE)
 14. [À mettre en avant](https://github.com/zCargan/Projet-int-gration/wiki/14.-A-mettre-en-avant)
 15. [Manuel d'installation](https://github.com/zCargan/Projet-int-gration/wiki/15.-Manuel-d'installation)
-16. [Ressources](https://github.com/zCargan/Projet-int-gration/wiki/Ressource)
+16. [Ressources](https://github.com/zCargan/Projet-int-gration/wiki/Ressources)
 17. [Résumés personnels](https://github.com/zCargan/Projet-int-gration/wiki/17.-R%C3%A9sum%C3%A9s-personnels)
 18. [US personnelles](https://github.com/zCargan/Projet-int-gration/wiki/18.-US-personnelles---vid%C3%A9os)
 19. [Vidéo + Screenshots](https://github.com/zCargan/Projet-int-gration/wiki/19.-Vid%C3%A9os-et-sreenshots-du-projet)
