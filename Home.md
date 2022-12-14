@@ -25,7 +25,7 @@ Guiot Louis | burgersnake11 | [US05](https://github.com/zCargan/Projet-int-grati
 Carlier Logan | zCargan | [US02](https://github.com/zCargan/Projet-int-gration/wiki/US02-:-En-tant-qu'utilisateur,-j'aimerais-avoir-accès-à-un-liste-d'objectifs-prédéfinis-afin-de-pouvoir-consulter-ceux-déja-existants.)| [US04](https://github.com/zCargan/Projet-int-gration/wiki/US04-:-En-tant-qu'utilisateur,-j'aimerais-pouvoir-me-créer-un-compte-afin-d'utiliser-l'application.)
 Leclercq Mathieu | Ma-Leclercq | [US03](https://github.com/zCargan/Projet-int-gration/wiki/US03-:-En-tant-qu'utilisateur,-j'aimerais-pouvoir-choisir-dans-la-liste-d'objectifs-prédéfinis-afin-de-pouvoir-ajouter-mes-buts-à-mon-profil.)| [US03](https://github.com/zCargan/Projet-int-gration/wiki/US03-:-En-tant-qu'utilisateur,-j'aimerais-pouvoir-choisir-dans-la-liste-d'objectifs-prédéfinis-afin-de-pouvoir-ajouter-mes-buts-à-mon-profil.)
 Blervarque Thomas | Ma-Leclercq | 
-Moyen Firmin | Ma-Leclercq | 
+Moyen Firmin | FirminMoyen | 
 Parfondry Mickael | Ma-Leclercq | 
 Heunen Henry | Ma-Leclercq | 
 
