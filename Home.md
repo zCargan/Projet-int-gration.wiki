@@ -13,7 +13,13 @@ Cette fonctionnalité permettra aux personnes les moins motivées/créatives de 
 
 Une montre connectée poussera les utilisateurs à marcher, à sortir dehors afin de bouger plus. En effet, dans la société actuelle, beaucoup de monde ne prend plus la peine de marcher, impactant par la même occasion gravement leur santé. Les capteurs sur cette montre seront un capteur de fréquence cardiaque, un GPS ainsi qu'un accéléromètre.
 
+![phot montre](https://user-images.githubusercontent.com/64102236/207692405-3467bf72-aa22-49ca-bc5f-984842d85a4b.jpg)
+
+
 Les données des capteurs seront analysées afin de pouvoir les afficher afin de constater l'évolution ou non de leur état de capacité physique.
+
+
+![IMG_20221211_181937](https://user-images.githubusercontent.com/64102236/207692453-41b00719-1afb-48fb-9d92-1a32a845746c.jpg)
 
 Le but de notre application est de permettre aux gens de se rencontrer à travers les objectifs en commun, de se dépasser et de devenir une meilleure version de nous même.
 
