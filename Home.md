@@ -21,7 +21,8 @@ Une montre connectée poussera les utilisateurs à marcher, à sortir dehors afi
 Les données des capteurs seront analysées afin de pouvoir les afficher afin de constater l'évolution ou non de leur état de capacité physique.
 
 
-![IMG_20221211_181937](https://user-images.githubusercontent.com/64102236/207692453-41b00719-1afb-48fb-9d92-1a32a845746c.jpg)
+![IMG_20221211_181937](https://user-images.githubusercontent.com/64102236/207693125-1a71341b-9d23-4803-a710-0de0b89fabc2.jpg)
+
 
 Le but de notre application est de permettre aux gens de se rencontrer à travers les objectifs en commun, de se dépasser et de devenir une meilleure version de nous même.
 
