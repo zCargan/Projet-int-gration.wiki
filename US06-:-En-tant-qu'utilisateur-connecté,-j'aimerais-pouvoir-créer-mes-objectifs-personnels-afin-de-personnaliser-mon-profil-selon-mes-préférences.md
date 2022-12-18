@@ -6,7 +6,7 @@ Nombre d'heures estimées : 8H
 
 Nombre d'heures réel : 14H
 
-Difficulté : 5/10
+Difficulté : 6/10
 
 Importance : 8/10
 
