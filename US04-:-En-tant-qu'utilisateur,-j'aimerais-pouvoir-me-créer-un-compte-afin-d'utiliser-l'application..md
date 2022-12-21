@@ -36,11 +36,10 @@ Il doit de fait par la suite renseigner une autre adresse email ou choisir un au
 
 ## Validations génériques
 
-# Apparence / Layout
+* Le taux de couverture de test de la US est supérieur à 80%
+* Au moins 2 membres du groupe ont validé l'US
+* Le client a pris connaissance du résultat final et l'a validé
 
-## Emplacement
-
-## Maquettes
 
 # Dépendances techniques
 
