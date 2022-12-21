@@ -43,7 +43,7 @@ Heunen Henry | ? | ?| ?
 ----
 
 ### Lien de l'application
-[Application](https://www.newme.ovh)
+[NewMe](https://www.newme.ovh)
 
 ----
 
