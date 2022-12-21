@@ -12,7 +12,7 @@ Ce dernier trouve que  :
 
 Au niveau de certaine page, les contrastes ne sont pas suffisament marqué pour permettre de bien savoir utiliser les pages. Une trop grande concentration est nécessaire afin de pouvoir lire ce qui y est écris
  
-- Le client est content de l'avancement sur certaines fonctionalitées notament la carte et la gestion des comptes.<br> : 
+- Le client est content de l'avancement sur certaines fonctionalitées notament la carte et la gestion des comptes : <br> 
 
 Il est réellement content de la partie inscription avec les diverses vérifications et l'email de confirmation. 
 
