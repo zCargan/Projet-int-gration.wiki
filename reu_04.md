@@ -6,4 +6,6 @@ le client est content de l'etat general du projet bien qu'il ait toujours quelqu
 
 Neanmoins, le client est content de la façon dont nous avons geré la securisation des données et des fonctionalitées implémentées jusqu'a present. <br>
 
+Il est aussi satisfait de notre prototpe de montre connectée 
+
 Il nous encourage a continuer sur cette lancé pour mener le projet a bien. 
