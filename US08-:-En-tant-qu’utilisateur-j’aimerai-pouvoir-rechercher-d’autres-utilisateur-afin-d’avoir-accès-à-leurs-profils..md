@@ -2,7 +2,7 @@ US08 : En tant qu’utilisateur j’aimerai pouvoir rechercher d’autres utilis
 
 # Description, intérêt et objectif
 
-Un utilisateur pourra via une barre de recherche taper le nom d’un autre utilisateur, si celui-ci existe il pourra cliquer sur son nom et prénom et sera redirigé vers son profil.
+Un utilisateur pourra via une barre de recherche taper le nom d’un autre utilisateur, une liste d'utilisateur existant s'afficheront en fonction des lettres frappé dans la barre de recherche ,si celui-ci existe il pourra cliquer sur son pseudo et sera redirigé vers son profil.
 
 # Valeur pour le client
 
