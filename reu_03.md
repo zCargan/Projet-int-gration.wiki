@@ -15,7 +15,7 @@ De plus, toute l'interface des pages n'a pas été revue ; En effet, certaine pa
 En effet, ce dernier étant également dans l'informatique, il nous a posé des questions sur notre manière de sécurisé les comptes, et attend des changements lié à la sécurisation de ces derniers.
 Il estime la sécuritée actuelle pas suffisante, et attend plus de protection liée à la session et sur la manière dont nous stockons les mots de passe.
 
-Il aimerait que le site soit plus responsive : <br> :
+Il aimerait que le site soit plus responsive : <br> 
 
 L'une de ses demandes étaient que le site soit également disponible sur mobile. Il attend donc une version mobile afin de pouvoir l'utiliser sur son smartphone.
 
